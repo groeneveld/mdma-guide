@@ -414,7 +414,7 @@ Any pharmaceutical or therapeutic intervention relies on a multitude of choices 
 - I drew on an especially wide diversity of evidence: memory reconsolidation, complex systems, defense cascade, predictive processing, clinical therapy practice, personal experience, and the MDMA therapy user community.
 - My experience using MDMA therapy (\~30 sessions) and memory reconsolidation (\~#reconsolidation-hours hours) for complex trauma grounds this work in a way that would be impossible using only theory or clinical experience.
 - The model is based on independently well-supported causal theories (memory reconsolidation, complex systems, and the defense cascade).
-- I posted each major draft version for public critique on #link("www.reddit.com/r/mdmatherapy"). I used this feedback to make improvements.
+- I posted each major draft version for public critique on #link("https://www.reddit.com/r/mdmatherapy"). I used this feedback to make improvements.
 - I used Claude Opus inside a #link("https://github.com/groeneveld/latex_claim_verifier")[custom harness] I made to double-check that my claims are supported by their citations. I ran this for almost every citation that I could easily download the text of, which was perhaps 80% of them. I also used the same LLM to double-check that entire sections follow from my primary, though not secondary, citations in @efficacy, @science, @sec:dosing, @frequency, @interactions, and @sec:grounding.
 
 === Reasons to be Skeptical
@@ -1434,8 +1434,8 @@ A practitioner may provide
 - an introduction to a sometimes-complex process
 - an outside perspective on things that are difficult to figure out from a first-person view
 - personalized education on trauma, healing, what healthy relational patterns look like, and healthy ways to deal with emotions
-- in-session assistance for exercises or issues that are difficult to solve by yourself while in an altered state of consciousness (e.g., PSIP~@razviPSIP)
-- expert personalized assistance through the occasionally intense ups and downs of your long-term healing journey. This includes recommendations for or direct assistance with grounding techniques, non-MDMA reconsolidation, session planning, and helping you solve related issues in your life.
+- in-session assistance with exercises or issues that are difficult to solve by yourself while in an altered state of consciousness (e.g., PSIP~@razviPSIP)
+- expert personalized assistance through the ups and downs of your long-term healing journey
 - adequately pure MDMA, depending on the provider
 - improved medical screening for conditions that might make MDMA particularly risky for an individual, depending on the provider's expertise
 - in-session medical monitoring and intervention capacity, depending on the provider. This makes MDMA therapy safer for people with some medical conditions, like severe cardiovascular issues.
@@ -1444,7 +1444,7 @@ A practitioner may provide
 <factors-favoring-self-guidance>
 Finding a skilled, ethical, affordable, and well-matched practitioner is difficult.
 
-Practitioner guidance is expensive when it's not covered by insurance. In 2026, in the US, a guided psychedelic therapy session including pre- and post-session support costs in the low \$1000s~@cost1@cost2@cost3. MDMA itself only costs 6--50~Euros per gram (in Europe in 2022), which is enough for 5--10 sessions~@euMDMA.
+Practitioner guidance is expensive when it's not covered by insurance. In 2026, in the US, a guided psychedelic therapy session, including pre- and post-session support, costs in the low thousands of dollars~@cost1@cost2@cost3. MDMA itself only costs 6--50~euros per gram (in Europe in 2022), which is enough for 5--10 sessions~@euMDMA.
 
 Scheduling is easier when you don't need to find a day when your practitioner is also available.
 
@@ -1452,40 +1452,40 @@ Self-guidance may be the only option for those who have been traumatized by ment
 
 I suspect that access to a high-quality trip sitter improves the safety and efficacy of MDMA therapy. Sitters aren't replacements for practitioners, but could make effective solo sessions significantly more accessible. The sitter should be trustworthy, empathetic, and emotionally non-reactive~@thalSitter.
 
-As discussed in @suicideCops, some licensed practitioners may call the cops on you if they think you are at high risk of imminent suicide or hurting someone, or you are so psychotic that you might do one of the former accidentally. Involuntary commitment can be traumatizing and often actually _increases_ the risk of suicide and hurting other people.
+As discussed in @suicideCops, some licensed practitioners may call the cops on you if they think you are at high risk of imminent suicide or hurting someone, or think that you are so psychotic that you might cause such harm accidentally. Involuntary commitment can be traumatizing and often actually _increases_ the risk of suicide and hurting other people.
 
-Practitioners who are ethical and skilled but whose style or personality is not a good match for you should be easy to approach about this mismatch. They might even recommend colleagues who they think would be a better match. The risks inherent in working with an ethical and skilled practitioner who you don't match well with mostly involve wasted time and money. However, the risks of unethical or unskilled practitioners can include
+Practitioners who are ethical and skilled but whose style or personality is not a good match for you should be easy to approach about this mismatch. They might even recommend colleagues who they think would be a better match. The risks inherent in working with an ethical and skilled practitioner whom you don't match well with are mostly wasted time and money. However, the risks of unethical or unskilled practitioners can include
 - emotional, physical, financial, or sexual abuse
 - unnecessary dependence on the practitioner
-- increased risk of overwhelming symptom worsening
+- overwhelming symptom worsening
 - demoralizing, ineffective treatment
-- false beliefs of abuse~@Scoboria07022017
+- false beliefs about having been abused~@Scoboria07022017
 - false beliefs about how trauma and mental illness work
 
 === Recommended Models
 <recommended-models>
-- Start off with a practitioner who is MDMA-trained or personally experienced with the complexities of MDMA therapy. Transition to self-guided sessions with as-needed therapy with your provider when you and your clinician collaboratively decide that you are ready.
+- Start off with a practitioner who is MDMA-trained or personally experienced with the complexities of MDMA therapy. When ready, transition to self-guided sessions in addition to as-needed therapy with your provider.
 
   _I think this is the ideal model for most people who can access a skilled, ethical, affordable, and well-matched provider. It offers dramatically lower costs than continually working with a provider, and there are numerous anecdotal reports of people (including myself) finding it safe and effective._
-- Work with a non-MDMA-trained practitioner and collaboratively assess your readiness with them. You might read @psychologicalRisks together. If your reward/risk ratio is high enough, you self-guide all your medicine sessions while maintaining as-needed therapy sessions with your clinician. You also use high-quality resources to educate yourself on the nuances of effective and safe MDMA therapy and use a high-quality sitter as appropriate, which includes at least the first several sessions.
+- Work with a non-MDMA-trained practitioner and collaboratively assess your readiness with them. You might read @psychologicalRisks together. You self-guide all your medicine sessions in addition to maintaining as-needed therapy sessions with your clinician. You also use high-quality educational resources and have a good sitter for the first few sessions unless you have prior experience with MDMA or psychedelics.
 
-  _I think this model is more difficult and riskier than the previous option, but still reasonable for most people who can't access the right provider or already have a trusted non-MDMA-trained provider._
-- Self-guide all your sessions and do all of your own between-session work, perhaps talking about your healing journey with emotionally skilled friends or friends skilled in safely using MDMA for healing. You also read high-quality literature on trauma healing and MDMA therapy (like this book) and use a trusted sitter for at least the first few sessions unless you have prior experience with psychedelics.
+  _I think this model is more difficult and riskier than the previous option, but still reasonable for most people who can't access the right provider or who already have a trusted non-MDMA-trained provider._
+- Self-guide all your sessions and do all of your own between-session work. You talk about your healing journey with other people who practice MDMA therapy. You also read high-quality literature on trauma healing and MDMA therapy (like this book) and use a trusted sitter for at least the first few sessions unless you have prior experience with MDMA or psychedelics.
 
   _I think this model is reasonable for people who have the capacity to work through intense and difficult emotional experiences._
 - Continually work with an MDMA-trained practitioner.
 
-  _This model is the only one that has been investigated in clinical trials, where it was shown to work well~@mitchellMDMAClinicalTrial2. I think this model is important for people with a personal history of recurrent psychosis or mania that the individual cannot manage by themselves. A practitioner who has experience with these states can provide valuable reality testing and guidance in case MDMA therapy activates either of these symptoms. This model may also be necessary for people with a severe lack of impulse control and escapist habits or a serious addiction to stimulants who might abuse MDMA if they had their own supply._
+  _This model is the only one that has been investigated in clinical trials, where it was shown to work well~@mitchellMDMAClinicalTrial2. I think this model is important for people with a personal history of recurrent psychosis or mania that they cannot manage by themselves. A practitioner who has experience with these states can provide valuable reality testing and guidance in case MDMA therapy activates either of these symptoms. This model may also be necessary for people with a severe lack of impulse control or a serious addiction to stimulants who might abuse MDMA if they had their own supply._
 
 I don't recommend self-guiding without high-quality reference material and an understanding of the nuances of safe and effective healing. The lack of an accurate framework to contextualize the variety of experiences in MDMA therapy impairs safety, efficacy, and your ability to fully access the possible benefits.
 
 == How to Find a Practitioner
 <sec:howtofind>
-Practitioners vary widely in skill, ethical behavior, and how good a fit they are to your needs. Choose one carefully; many practitioners have appeared in the news for harming their clients~@hallMad. Some are even members of groups that practice organized abuse. I recommend using #prosecite(<safetyFlags>) to evaluate the practitioners you are considering working with. I also recommend using the #citetitle(<BRWAIdownload>) to evaluate the quality of your therapeutic relationship, which has a moderate impact on the effectiveness of therapy~@fluckiger2018alliance.
+Practitioners vary widely in skill, ethical behavior, and how good a fit they are for your needs. Choose one carefully; many practitioners have appeared in the news for harming their clients~@hallMad. I recommend using #prosecite(<safetyFlags>) to evaluate the practitioners you are considering working with. I also recommend using the #citetitle(<BRWAIdownload>) to evaluate the quality of your therapeutic relationship, which has a moderate impact on the effectiveness of therapy~@fluckiger2018alliance.
 
-Licensure might offer some protection against harm and incompetence. Licensed clinicians have usually had background checks, a couple of years of typically so-so education, and a few years of pre-licensure clinical experience. There are also subject to formal complaint processes.
+Licensure might offer some protection against harm and incompetence. Licensed clinicians have usually had background checks, a couple of years of typically so-so education, and a few years of pre-licensure clinical experience. They are also subject to formal complaint processes.
 
-#link("www.reddit.com/r/mdmatherapy") maintains a list of practitioner directories and referral services in the sidebar (on the new Reddit; not old.reddit.com). You may also be able to find practitioners by talking to people at psychedelic meetups.
+#link("https://www.reddit.com/r/mdmatherapy") maintains a list of practitioner directories and referral services in the sidebar (on the new Reddit, not old.reddit.com). You may also be able to find practitioners by talking to people at psychedelic meetups.
 
 See the following for further information about harm in the psychedelic community:
 - #prosecite(<abuseLetter>)
@@ -1494,11 +1494,11 @@ See the following for further information about harm in the psychedelic communit
 
 == Involuntary Inpatient Commitment
 <suicideCops>
-Licensed practitioners are often legally obligated to call the police on you if they think you are at high risk of hurting someone or are so psychotic that you might do so accidentally. They might also coerce you into going to hospital yourself under explicit or implicit threat of calling the police on you. In practice, what the practitioner does depends on their possibly flawed interpretation of local laws, how much they fear being sued or losing their license if someone is hurt, and how much they believe hospitalization will help you. Practitioners may also call the police on you, or threaten to do so, for suicidal ideation or planning. If you are suicidal or fantasize about hurting your abuser, I strongly suggest asking your provider to elaborate on their decision criteria before you open up to them. Then you can decide if you can cope with the level of self-censorship necessary to not cross their boundary. Or, you may trust your provider enough that you can be completely open with them because you know they will only tell you to go to the hospital if you really need it. In that case you could write up a crisis plan involving which hospital you want to go to, which family members or friends you want notified, etc.
+Licensed practitioners are often legally obligated to call the police on you if they think you are at high risk of hurting someone or are so psychotic that you might do so accidentally. They might also coerce you to go to the hospital yourself under explicit or implicit threat of calling the police on you. In practice, what the practitioner does depends on their possibly flawed interpretation of local laws, how much they fear being sued or losing their license if someone is hurt, and how much they believe hospitalization will help you. Practitioners may also call the police on you, or threaten to do so, for suicidal ideation or planning. If you are suicidal or fantasize about hurting your abuser, I strongly suggest asking your provider to elaborate on their decision criteria before you open up to them. Then you can decide if you can cope with the level of self-censorship necessary to not cross their boundary. Or, you may trust your provider enough that you can be completely open with them because you know they will only tell you to go to the hospital if you really need it. In that case you could write up a crisis plan specifying which hospital you want to go to, which family members or friends you want notified, and so on.
 
-If your provider does call the police on you, know that police typically have little training in mental health and will likely take your provider's word over yours~@alexanderInpatient. There is also a good chance that the police dragging you away against your will to a place you can't leave---where medical staff may do various invasive and non-consensual things to you---will traumatize you. Even worse, #textcite(<emanuelHospitalization>) found that (at least in Allegheny County) involuntary hospitalization actually significantly increases the chance of a patient dying by suicide or overdose or being charged with a violent crime over the 3 months following admittance. This only applied to cases where clinicians might disagree about admitting a patient (43% of evaluations in this study). It's not clear how well these results apply to situations where multiple clinicians would all agree on admitting a patient.
+If your provider does call the police on you, know that police typically have little training in mental health and will likely take your provider's word over yours~@alexanderInpatient. There is also a good chance that the police dragging you away against your will to a place you can't leave---where medical staff may do various invasive and non-consensual things to you---will traumatize you. Even worse, #textcite(<emanuelHospitalization>) found that (at least in Allegheny County) involuntary hospitalization significantly increases the chance of a patient dying by suicide or overdose, or being charged with a violent crime in the 3 months following admission. This finding only applied to cases where clinicians might disagree about admitting a patient (43% of evaluations in this study). It's not clear how well these results apply to situations where multiple clinicians would all agree on admitting a patient.
 
-#textcite(<alexanderInpatient>) is a good guide for navigating/avoiding the inpatient mental health system.
+#textcite(<alexanderInpatient>) is a good guide for navigating or avoiding the inpatient mental health system.
 
 Involuntary outpatient commitment is also often abusive~@croftAOC, and there is no evidence that it's more effective than voluntary treatment~@kiselySystematicReviewMetaanalysis2025.
 
@@ -1701,7 +1701,7 @@ I think these are likely tonic/collapsed immobility or something closely related
 
 It's also conceivable that some people have atypical reactions to MDMA, though I suggest working through the immobility recommendations first even if you suspect an atypical reaction. Feeling convinced that MDMA therapy doesn't work for you is also reported as a common sign of immobility (presumably the schemas causing immobility rather than the immobility itself)~@razviDissociation.
 
-Note that emotional processing often stops after a few hours due to exhaustion (a therapy hangover). This isn't a concern; it's a sign of success. If you're unsure whether you're experiencing a therapy hangover vs. immobility, I recommend working through the immobility recommendations.
+Note that emotional processing often stops after a few hours due to exhaustion (a therapy hangover). This isn't a concern; it's a sign of success.
 
 === Not Accessing Any Memories of Traumatic Events
 <not-accessing-any-memories-of-traumatic-events>
@@ -1805,7 +1805,7 @@ I recommend #textcite(<psychedelicrecoveredmemory>) for a nuanced guide on psych
 // All momory-like experiences are present-moment
 
 === Session Included Unusual Elements Not Mentioned Here
-Abundant anecdotal reports show that MDMA can produce an array of unusual effects. I'm not sure what to make of any that are not covered in this book. You'll have to experiment or ask other people. Try #link("www.reddit.com/r/mdmatherapy").
+Abundant anecdotal reports show that MDMA can produce an array of unusual effects. I'm not sure what to make of any that are not covered in this book. You'll have to experiment or ask other people. Try #link("https://www.reddit.com/r/mdmatherapy").
 
 === Changes in Senses of Self, Existence, or Spirituality
 <selfinsight>
@@ -1850,7 +1850,7 @@ It's not fully clear to me how that shift also facilitates the commonly reported
 <disappointment>
 This feeling might be divided into two categories. The first is wanting to be healed or emotionally safe. Continued reconsolidation will gradually deliver this, provided that stuck schemas are the issue~@eckerUnlocking. The second is missing the special qualities of MDMA, like "everything is okay just as it is" (my words) or the vividness, realness, and beauty of many sensations~@erowidMDMA@eisnerStory. These qualities can also include the absence of ever-present layers of existential disconnection, rumination, and unnecessary aversion to discomfort. I'm not sure to what extent these qualities are achievable without being on MDMA or psychedelics. Meditation manuals that discuss similar states disagree on whether they can be transient, constant, or temporary but recallable on demand~@ingram2018mastering@burbea2014seeing@kornfield1993path@sayadaw2016manual@youngScience@goenkaLiving. The confusion might come from different authors using different words for subtle, inexplicable phenomena; misrepresenting their experience; uncritically repeating dogma; or reporting the outcomes of different types of practices.
 
-Using MDMA more frequently or with higher doses is usually not sustainable. The positive effects decrease and the negative effects increase~@beckPursuit.
+Using MDMA frequently or at higher doses to maintain its effects is generally self-limiting~@beckPursuit. The positive effects decrease and the negative effects increase until it's no longer satisfying.
 
 == Afterglow
 <afterglow>
@@ -1904,7 +1904,7 @@ Here are various practices and medicines I think are particularly useful.#footno
   - #textcite(<iceers>) offers integration sessions for challenging experiences.
   - #textcite(<rabbitClinic>) offers therapy for challenging experiences.
 
-  Numerous individual therapists offering psychedelic integration services are also easily found with a web search for "psychedelic integration directory." #link("www.reddit.com/r/mdmatherapy") also maintains a list of practitioner directories and referral services in the sidebar (on the new Reddit; not old.reddit.com).
+  Numerous individual therapists offering psychedelic integration services are also easily found with a web search for "psychedelic integration directory." #link("https://www.reddit.com/r/mdmatherapy") also maintains a list of practitioner directories and referral services in the sidebar (on the new Reddit, not old.reddit.com).
 
   Coherence therapy is one of the few therapeutic frameworks explicitly grounded in the principles of memory reconsolidation~@eckerUnlocking. I recommend #prosecite(<lesswrongCoherenceTherapy>) for an introduction to the framework. Interested readers can follow up with #prosecite(<eckerUnlocking>). A directory of trained therapists is maintained at #textcite(<coherenceDirectory>).
 
