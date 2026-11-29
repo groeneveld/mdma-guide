@@ -93,6 +93,7 @@
     - Remembering Previously Forgotten Events
     - Session Included Unusual Elements Not Mentioned Here
     - Changes in Senses of Self, Existence, or Spirituality
+    - Disappointment That Life Doesn't Always Feel Like It Does on MDMA
   - Afterglow
   - Assessing Whether the Session Worked
 - Between Sessions

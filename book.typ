@@ -165,11 +165,11 @@
   subtitle: [An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade],
   author: [Mark Groeneveld],
   date: [Preprint Draft Version 6.x; #datetime.today().display("[month repr:long] [day padding:none], [year]"). The book is a work in progress; it needs to be reviewed and substantively edited again. Safety recommendations are still being refined.],
-  bluf: [MDMA permanently resolves most emotional, behavioral, and mental health issues that you trigger and stay present with during a session. It is rapid compared to conventional therapy but is usually not a quick fix. Those with severe complex trauma can go through a long series of ups and downs that gradually trends upward.]
+  bluf: [MDMA permanently resolves many emotional, behavioral, and mental health issues that you trigger and stay present with during a session. MDMA therapy is rapid compared to conventional therapy but is usually not a quick fix. Those with severe complex trauma can go through a long series of ups and downs that gradually trend upward.]
 )[
 This work is licensed under #link("https://creativecommons.org/licenses/by/4.0/")[CC BY 4.0].
 
-This book is available in #link("https://raw.githubusercontent.com/groeneveld/mdma-guide/refs/heads/main/Open%20MDMA.epub")[EPUB], #link("https://groeneveld.github.io/mdma-guide/")[HTML], and #link("https://raw.githubusercontent.com/groeneveld/mdma-guide/refs/heads/main/Open%20MDMA.pdf")[PDF]. When sharing the book, please use one of those links to ensure that people have the latest version. I update it weekly. You can sign up for notifications of new major versions (\ yearly updates) at #link("https://github.com/groeneveld/mdma-guide"). Select the _Watch_ dropdown at the top right, choose _Custom,_ then _Releases._ The major versions are also posted at #link("https://doi.org/10.31234/osf.io/aps5g") with a DOI.
+This book is available in #link("https://raw.githubusercontent.com/groeneveld/mdma-guide/refs/heads/main/Open%20MDMA.epub")[EPUB (ebook)], #link("https://groeneveld.github.io/mdma-guide/")[HTML (web)], and #link("https://raw.githubusercontent.com/groeneveld/mdma-guide/refs/heads/main/Open%20MDMA.pdf")[PDF]. When sharing the book, please use one of those links to ensure that people have the latest version. I update it weekly. You can sign up for notifications of new major versions (\ yearly updates) at #link("https://github.com/groeneveld/mdma-guide"). Select the _Watch_ dropdown at the top right, choose _Custom,_ then _Releases._ The major versions are also posted at #link("https://doi.org/10.31234/osf.io/aps5g") with a DOI.
 
 I'd love to hear your thoughts at #link("mailto:mgroeneveld@protonmail.ch"). I'm curious how you're using the manual, what you like, and what you don't. Please let me know about any errors. You can also submit anonymous feedback #link("https://docs.google.com/forms/d/e/1FAIpQLScZe2h4L9PcLQGGpuerk44FXiWThRC2w6YNwSm67OXIJun-rA/viewform?usp=dialog")[here].
 
@@ -209,7 +209,7 @@ Because MDMA therapy was almost my last option, knowing how to do it right was e
 
 I try to strike a balance between practical applicability and scientific robustness. My core assumptions, my reasons for believing each, and my confidence in them are laid out in @sec:assumptions.
 
-The strength and novelty of this book lie in the synthesis of multiple theoretical frameworks for describing MDMA therapy, namely memory reconsolidation, predictive processing, complex systems, and the defense cascade model of autonomic threat response. The book is also valuable as a comprehensive review and guide to most aspects of MDMA therapy that are accessible to solo users, clients, and practitioners. I'm not aware of any other work that rigorously covers the same territory. Its mechanistic, science-based approach will appeal to readers uninterested in the New Age and shamanic beliefs that pervade psychedelic spaces. It also avoids the neurobabble#footnote[_babble_ is a term for explanations that are superficially scientific but actually poorly supported, like polyvagal theory~@luckPolyvagal. Babble often serves the function of _illness myths_ that justify subjective suffering in a way that is congruent with a culture's beliefs about which illnesses are valid and which aren't.] endemic to popular and clinical discourse on mental health.
+The strength and novelty of this book lie in the synthesis of multiple theoretical frameworks for describing MDMA therapy, namely memory reconsolidation, predictive processing, complex systems, and the defense cascade model of autonomic threat response. The book is also valuable as a comprehensive review and guide to most aspects of MDMA therapy that are accessible to solo users, clients, and practitioners. I'm not aware of any other work that rigorously covers the same territory. Its mechanistic, science-based approach will appeal to readers uninterested in the New Age and shamanic beliefs that pervade psychedelic spaces. It also avoids the neurobabble and psychobabble#footnote[_babble_ is a term for explanations that are superficially scientific but actually poorly supported, like polyvagal theory~@luckPolyvagal. Babble often serves the function of _illness myths_ that justify subjective suffering in a way that is congruent with a culture's beliefs about which illnesses are valid and which aren't.] endemic to popular and clinical discourse on mental health. I really prioritized not doing cargo-cult science~@feynmanCargo.
 
 I think my recursive approach produced a higher-quality and better-grounded book than working from theory or personal experience alone would have. Personal experience informed theory, which then informed interpretation of personal experience, which further informed theory, and so on.
 
@@ -284,7 +284,7 @@ Symptom worsening is sometimes caused by experiences that feel like remembering 
 #heading(level: 2, numbering: none, outlined: false)[The MDMA Therapy Session]
 A standard, safe dose is 100\u{202F}mg for body masses less than 60\u{202F}kg (132\u{202F}lb) and 125\u{202F}mg for those heavier#mdcite(<liechtiInteractions>, <baggottSupplements>). People over 75 years old also start with 100\u{202F}mg. These doses can be adjusted if the standard dose doesn't work for you. Low doses generally don't work, and too high a dose might be so blissful that you can't engage with your stuck schemas.
 
-Booster doses at half the strength of the initial dose are sometimes taken 1.5--2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions#mdcite(<baggottSupplements>). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, *gradually reduce the amount of MDMA you take to find your minimum effective dose.*
+Booster doses at half the strength of the initial dose are sometimes taken 1.5--2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions#mdcite(<baggottSupplements>). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, *gradually reduce the amount of MDMA you take to find your minimum dose that is still strongly effective.*
 
 The main activity is emotionally engaging with your issues. This often happens naturally when you just take MDMA and let yourself feel whatever comes up without trying to control the experience. If not much is happening or you're spending your time thinking, try deliberately activating (triggering) your anxieties, depression, panic, etc., then staying with that feeling, whatever it is. If you have the right dose of MDMA and aren't dissociating, those feelings should gradually dissipate as the schemas that create them update. If you don't have a clear idea of your issues, pre-session journaling or therapy might help.
 
@@ -292,7 +292,7 @@ If you're dissociating, #textcite(<razviPSIP>, supplement: [p. 14]) recommends "
 
 Post-session journaling, therapy, nature walks, and other introspective activities might help you further process your feelings.
 
-It's common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It's often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself and a therapy hangover can also last a few days.
+It's common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It's often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself can also last a few days.
 
 The Fireside Project offers a hotline to help people through challenging psychedelic experiences at #link("tel:+1 (623) 473-7433") in the USA. #link("https://tripsit.me/webchat") is a chatroom available anywhere.
 
@@ -308,7 +308,7 @@ There are a few important factors when working with a guide, therapist, or other
 - *Well-matched:* You should have a good relationship. You can use the #link("https://greenspacehealth.com/en-us/br-wai")[Brief Revised Working Alliance Inventory] to assess your relationship with your practitioner.
 
 #heading(level: 2, numbering: none, outlined: false)[Medical, Psychological, and Drug Interaction Risks]
-A limited course of MDMA therapy is generally well tolerated, but there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of these are best guesses based on sparse evidence.
+Drug-misuse experts consistently rank MDMA as significantly less harmful than marijuana and far less harmful than alcohol~@nuttDrugHarms@bonomoHarms@crossinHarms. However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence.
 
 #lead[Always avoid (significant risk of death or irreversible damage):]
 - MAOIs and ayahuasca
@@ -320,8 +320,8 @@ A limited course of MDMA therapy is generally well tolerated, but there are dang
 - a family or personal history of psychosis
 - a personal history of addiction to stimulants
 - a total dose over 2\u{202F}mg/kg per session, especially across more than a handful of sessions
-- session spacing of less than 4 weeks
-- drugs, medications, supplements, herbs, and large doses of caffeine
+- session spacing of less than 4 weeks at 1.5\u{202F}mg/kg per session. Higher doses likely increase safe spacing.
+- drugs, medications, supplements, and herbs, including large doses of caffeine
 - liver and cardiovascular problems
 - other serious medical conditions, especially ones that are neither well managed nor mild, as assessed by a doctor~@mitchellMDMAClinicalTrial2
 - doing MDMA therapy while living with your abuser. They may react poorly to anger toward them that therapy unearths.
@@ -331,9 +331,7 @@ A limited course of MDMA therapy is generally well tolerated, but there are dang
 - Ideally, avoid SSRIs and SNRIs for 2 months prior to the session.
 - Test your MDMA. The presence of some common adulterants can be checked with reagent test kits; #link("https://www.reddit.com/r/ReagentTesting/wiki/test_kit_suppliers") maintains a list of suppliers. Laboratory testing is much better; #link("https://www.reddit.com/r/ReagentTesting/wiki/labs") maintains a list of labs. Labs can measure the amount of MDMA and other ingredients.
 - People with a personal history of mania should take care to sleep well before and after the session; sleep aids can help with this. They should also skip booster doses at first, then gradually increase the total dose on subsequent sessions if needed.
-- Only start MDMA therapy if you have slack in your life and can do a lot more therapy, MDMA-facilitated or otherwise, in the near future. On rare occasions, post-session symptom exacerbation can be severe. While it can be a part of the healing process when managed well, exacerbation can require a lot of therapy to resolve, and it may not resolve as quickly as you want.
-
-  An exception may be people with secure attachment and no mental illness, who I think have very little chance of severe exacerbation.
+- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, taking a week off work is needed. On rare occasions, for people with intense complex trauma, post-session symptom exacerbation is severe and persists until you work through it with more therapy (MDMA-assisted or not) or other practices.
 - Avoid driving and other risky activities on the same day as the session.
 
 #mdonly[
@@ -406,9 +404,9 @@ I applied these checks on the validity of my references while writing this book:
 Any pharmaceutical or therapeutic intervention relies on a multitude of choices that have not been rigorously studied. In this case they might include questions like 1.6\u{202F}mg/kg vs. 1.4\u{202F}mg/kg of MDMA; non-directive vs. minimally directive therapy; and which type of therapist training is best. Any manual or practice, including mine, thus inherently depends on a lot of educated guesswork to fill in the gaps between the main support beams of validated theory and practice. Beyond that general caveat, these uncertainties are particularly important to flag:
 - As discussed in @ppHypotheses, I don't know how MDMA facilitates reconsolidation.
 - Symptom worsening seems associated with severe complex trauma, but besides that, I don't know how to predict an individual's risk. It's also uncertain when more MDMA therapy will reduce or increase symptoms in the short term. See @sec:complex for more information.
-- I don't know when or why MDMA therapy might not work for someone, apart from the somewhat-known factors of opioid dampening~@razviPSIP, intense avoidance, and recent use of SSRIs and SNRIs~@feducciaSSRIDiscontinuation. There may be unknown but necessary factors in addition to the right dose of MDMA, activation of a stuck schema, and non-avoidance.
-- I can't explain the metaphorical closed-eye visuals and experiences that some people have.
-- The complex systems and predictive processing frameworks plausibly explain most adverse effects from MDMA therapy as part of an "it gets worse before it gets better" phase. When the symptoms are not objectively measureable, like body temperature, I don't know how to distinguish healthy symptom worsening from other types of treatment-induced problems which could be purely harmful.
+- I don't know when or why MDMA therapy might not work for someone, apart from the somewhat-known factors of opioid dampening~@razviPSIP, tolerance~@farreTolerance@parrottTolerance, recent use of SSRIs and SNRIs~@feducciaSSRIDiscontinuation, too low a dose~@bediMDMALowDose, not activating a stuck schema~@eckerUnlocking, and avoidance.
+- As discussed in @sec:troubleshooting, it's sometimes not clear what is causing a problem in a session. Different phenomena can have similar effects that only a highly experienced user or practitioner can distinguish.
+- The complex systems and predictive processing frameworks plausibly explain most adverse effects from MDMA therapy as part of an "it gets worse before it gets better" phase. When the symptoms are not objectively measureable, like body temperature, I don't know how to distinguish healthy or productive symptom worsening from other types of treatment-induced problems which could be purely harmful.
 
 === Reasons to be Confident
 <reasons-to-be-confident>
@@ -726,11 +724,11 @@ When activated, schemas can generate~@eckerUnlocking
 - behavioral impulses
 - somatic sensations, like psychosomatic pain
 
-These _symptoms_ are not the schema/model itself, just its outputs~@eckerUnlocking.#footnote[#metadata("anchor") <retrieval>Brains and mental models are complicated and poorly understood. However, therapy can help us gain a decent comprehension of how a particular schema developed, works, and influences us~@eckerUnlocking. In the example of Richard from #textcite(<eckerUnlocking>), he starts noticing fear and the thought "they hate me" when he thinks about confidently speaking up in meetings. Through therapy, he gains awareness of the structure of the schema, which takes the form of the verbalized thought "Having a feeling of confidence as you speak turns you into an arrogant asshole, like Dad." It's accompanied by a deep sense that the explanation is right. In my experience, MDMA also facilitates access to a verbalized structure of a schema, either immediately or after some reconsolidation.] Some symptoms may not be noticed or noticeable. For example, I've had many experiences in MDMA therapy where I notice the emotion first, and the belief only becomes clear after some amount of reconsolidation.
+These _symptoms_ are not the schema/model itself, just its outputs~@eckerUnlocking.#footnote[#metadata("anchor") <retrieval>Brains and mental models are complicated and poorly understood. However, therapy can help us gain a decent comprehension of how a particular schema developed, works, and influences us~@eckerUnlocking. In the example of Richard from #textcite(<eckerUnlocking>), they start noticing fear and the thought "they hate me" when they think about confidently speaking up in meetings. Through therapy, they gain awareness of the structure of the schema, which takes the form of the verbalized thought "Having a feeling of confidence as you speak turns you into an arrogant asshole, like Dad." It's accompanied by a deep sense that the explanation is right. In my experience, MDMA also facilitates access to a verbalized structure of a schema, either immediately or after some reconsolidation.] Some symptoms may not be noticed or noticeable. For example, I've had many experiences in MDMA therapy where I notice the emotion first, and the belief only becomes clear after some amount of reconsolidation.
 
 When schemas are stuck, these outputs become problems: stuck schemas push us to overreact, deny the truth, misjudge significant trade-offs, say hurtful things, etc. We may seek the connection and safety we desperately need in dysfunctional ways~@brownAttachmentDisturbances, or we may be too distracted by our distress to pay attention to the needs of those we love.
 
-Here's another example of a schema that became stuck. As a young child, Amy was frequently ridiculed by her peers whenever she spoke up in class or shared her opinions. She then learned "my opinions are shameful," experienced fear at the thought of speaking up, and had a behavioral inhibition to speaking up. This schema creates Amy's behaviors and beliefs. Even once Amy is old enough to reflect on the schema explicitly, she may not think about it or realize it isn't accurate.
+Here's another example of a schema that became stuck. As a young child, Amy was frequently ridiculed by her peers whenever they spoke up in class or shared her opinions. They then learned "my opinions are shameful," experienced fear at the thought of speaking up, and had a behavioral inhibition to speaking up. This schema creates Amy's behaviors and beliefs. Even once Amy is old enough to reflect on the schema explicitly, they may not think about it or realize it isn't accurate.
 
 Schemas can be particularly confusing when we don't know what events created them. This can happen if you were too young to form long-term episodic memories that persist into adulthood or if you don't explicitly recognize the link between an event and the schemas it created. People often develop inaccurate stories about stuck schemas to fill the explanatory gap. As Resmaa Menakem says in #textcite(<menakemContext>):
 
@@ -779,7 +777,7 @@ The update process often doesn't work for schemas created in traumatic situation
 
   More generally, the brain may inaccurately learn that certain information isn't useful or reliable and stop paying attention to it. For instance, the sensory muting of depression (colors appear more gray~@alexanderPrecision) plausibly follows from a "nothing matters" schema since, if nothing matters, sensory input is not useful.
 - *Misattribution:* Your brain might attribute contradictory evidence to the wrong cause~@salkovskisImportanceBehaviourMaintenance1991. For instance, you might take a lucky charm with you for protection whenever you go into places that activate a stuck schema. The stuck schema activates and you experience a clear indication that your fear hasn't come to pass, setting the stage for reconsolidation. However, your brain might then misinterpret that as evidence that your lucky charm worked instead of the truth that your schema is inaccurate.
-- *Opioid dampening* impairs cognition and sensory processing~@cheetahSigns, and thus it might impair reconsolidation. I don't include it in _muting_ because muting can flexibly tune out specific things; opioid dampening is indiscriminate chemical blunting.
+- *Opioid dampening* impairs cognition and sensory processing, and thus it might impair reconsolidation. I don't include it in _muting_ because muting can flexibly tune out specific things; opioid dampening is indiscriminate chemical blunting.
 
 In practice, it may be hard to determine which of these is present in any particular case. PTSD frequently causes people to feel disconnected from their bodies~@vanderKolkBody. Alexithymia is basically disconnection from emotions~@hogeveen2021alexithymia. These effects might be avoidance, muting, opioid dampening, or a combination of those. Luckily, as argued in @sec:sessionbarriers, all the mechanisms are addressed in the same way.
 
@@ -828,7 +826,7 @@ My own experience with schema-driven somatic symptoms illustrates how several of
 
 Not all health issues associated with mental illness are inaccurate perceptions. Inaccurate symptom predictions can also coexist with tissue damage or organ dysfunction~@berghPsychogenic. In these cases, symptoms are perceived as stronger or more pervasive than what the organ dysfunction or tissue damage is physically causing. The previously mentioned fixes may reduce symptom perception by aligning it with physiological reality.
 
-A common position is that stuck schemas indirectly cause organ dysfunction via chronic stress. #textcite(<berghPsychogenic>) thinks that the evidence for this pathway is weak, but I am not sure.
+A common position is that stuck schemas indirectly cause organ dysfunction via chronic stress. #textcite(<berghPsychogenic>) thinks that the evidence for this pathway is weak, but I don't know enough to evaluate that claim. It seems clear that the mind can regulate health-relevant processes in the body. For instance, attention appears to regulate inflammation~@mizrachiVoluntaryAttentionRegulates2026.
 
 Stuck schemas can also cause physical issues through driving harmful coping behavior or impairing your access to healthy activities. For instance, escapist schemas can create alcoholism and "if I move I'll die" schemas inhibit exercise.
 
@@ -859,7 +857,7 @@ Symptom worsening is problematic if it occurs when you don't have the slack to w
 
 I don't know any reliable way to reconsolidate complex stuck schema networks without ever falling into a worse attractor for a while. You may need to reconsolidate numerous stuck schemas over a long period of time to gradually shift the network from reactivity, with many stuck schemas, to resilience, with few or no stuck schemas. In other words, you may have to individually fill in most or all of the mental illness valleys in the mind's landscape that your ball can fall into. This can be compared to getting up from a chair. Sitting and standing are both stable positions. If you want to walk around and access a wider range of adaptive attractors, you have to stand up. The transition between the two is unstable, but that's the price of being able to walk.
 
-In practice, symptom improvement seems to typically outweigh symptom worsening, given that the MDMA therapy clinical trials showed significant average decreases in disability and functional impairment on a month-long timescale~@mitchellMDMAClinicalTrial@mitchellMDMAClinicalTrial2. Anecdotal reports suggest that symptom worsening is not related to dose as long as the dose is sufficient for reconsolidation or decreasing avoidance/muting. I think symptom worsening is more related to how much reconsolidation you did, which schemas you reconsolidated, and what things you experienced that had previously been avoided or muted. Anecdotal reports indicate that moderate symptom worsening lasting days or weeks after a session is common, and severe symptom worsening lasting months is rare.
+In practice, symptom improvement seems to typically outweigh symptom worsening, given that the MDMA therapy clinical trials showed significant average decreases in disability and functional impairment on a month-long timescale~@mitchellMDMAClinicalTrial@mitchellMDMAClinicalTrial2. Anecdotal reports suggest that symptom worsening is not related to dose as long as the dose is sufficient for reconsolidation or decreasing avoidance/muting. I think symptom worsening is more related to how much reconsolidation you did, which schemas you reconsolidated, and what things you experienced that had previously been avoided or muted. Anecdotal reports indicate that mild-to-moderate symptom worsening lasting days or weeks after a session is common, and severe symptom worsening lasting months is rare.
 
 === Healing in Complex Systems
 <healing-in-complex-systems>
@@ -880,7 +878,7 @@ It's unclear to me who will worsen, when they will worsen, and how long the wors
 
 = Safety
 <sec:safety>
-MDMA is often considered a risky substance due to its illegality, adulterants, and association with occasional harm in recreational contexts. However, the vast majority of these risks are caused by overheating, overhydration, and mixing drugs at raves~@riggDeaths. They are largely avoided by taking the right precautions or by not doing MDMA therapy if you have certain risk factors. This section covers drug interactions, medical contraindications, and psychological risks. Here is a summary of how to avoid or prepare for the most significant risks (in therapeutic contexts) discussed in the literature. Some of these are best guesses based on sparse evidence.
+MDMA is often considered a risky substance due to its illegality, adulterants, and association with occasional harm in recreational contexts. However, the vast majority of these risks are caused by overheating, overhydration, and mixing drugs at raves~@riggDeaths. They are largely avoided by taking the right precautions or by not doing MDMA therapy if you have certain risk factors. Drug-misuse experts consistently rank MDMA as significantly less harmful than marijuana and far less harmful than alcohol~@nuttDrugHarms@bonomoHarms@crossinHarms. This section covers drug interactions, medical contraindications, and psychological risks. Here is a summary of how to avoid or prepare for the most significant risks (in therapeutic contexts) discussed in the literature. Some of the following recommendations are best guesses based on sparse evidence.
 
 #lead[Always avoid (significant risk of death or irreversible damage):]
 - MAOIs and ayahuasca
@@ -892,8 +890,8 @@ MDMA is often considered a risky substance due to its illegality, adulterants, a
 - a family or personal history of psychosis#footnote[I use the terms _psychosis_ and _mania_ in this book rather than terms like _schizophrenia_ and _bipolar_ on the assumption that they are closer to natural kinds, and more predictive of risk, than DSM/ICD diagnoses.]
 - a personal history of addiction to stimulants
 - a total dose over 2\u{202F}mg/kg per session, especially across more than a handful of sessions
-- session spacing of less than 4 weeks
-- drugs, medications, supplements, herbs, and large doses of caffeine
+- session spacing of less than 4 weeks at 1.5\u{202F}mg/kg per session. Higher doses likely increase safe spacing.
+- drugs, medications, supplements, and herbs, including large doses of caffeine
 - liver and cardiovascular problems
 - other serious medical conditions, especially ones that are neither well managed nor mild, as assessed by a doctor
 - doing MDMA therapy while living with your abuser. They may react poorly to anger toward them that therapy unearths.
@@ -903,9 +901,7 @@ MDMA is often considered a risky substance due to its illegality, adulterants, a
 - Ideally, avoid SSRIs and SNRIs for 2 months prior to the session.
 - Test your MDMA.
 - People with a personal history of mania should take care to sleep well before and after the session; sleep aids can help with this. They should also skip booster doses at first, then gradually increase the total dose on subsequent sessions if needed.
-- Only start MDMA therapy if you have slack in your life and can do a lot of therapy, MDMA-facilitated or otherwise, in the near future. On rare occasions, post-session symptom exacerbation can be severe. While it can be a part of the healing process when managed well, exacerbation can require a lot of therapy to resolve, and it may not resolve as quickly as you want.
-
-  An exception may be people with secure attachment and no mental illness, who I think have very little chance of severe exacerbation.
+- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, taking a week off work is needed. On rare occasions, for people with severe complex trauma, post-session symptom exacerbation is intense and persists until you work through it with more therapy (MDMA-assisted or not) or certain other practices (see @sectionManagement).
 - Avoid driving and other risky activities on the same day as the session.
 
 This section aims to provide basic information, usable dosing and testing recommendations, and an overview of the most practically relevant effects and risks. It does not cover less common or less serious interactions between MDMA and drugs or medical conditions. I encourage consultation with a doctor or pharmacist for most individual questions about safety. Since clinicians generally have little knowledge of MDMA, I also suggest some papers to bring with you to an appointment.
@@ -914,7 +910,7 @@ Aside from the issues discussed later, a wide variety of health conditions may b
 
 == Basic Pharmacology
 <basic-pharmacology>
-MDMA is a serotonergic (releases serotonin) amphetamine with both sympathomimetic (stimulant) and connection-promoting properties, whose structure is shown in @fig:mdma. #textcite(<stockerConnectogen>) coined the term _connectogen_ for the class of drugs that MDMA belongs to. These drugs facilitate profound connection to self, body, senses, and others. The sense of self is maintained and hallucinations are minimal, unlike with the classic psychedelics or hallucinogens.
+MDMA is a serotonergic (releases serotonin) amphetamine with both sympathomimetic (stimulant) and connection-promoting properties, whose structure is shown in @fig:mdma. #textcite(<stockerConnectogen>) coined the term _connectogen_ for the class of drugs that MDMA belongs to. These drugs facilitate profound connection to self, body, senses, and others. The sense of self is maintained and hallucinations are generally mild, unlike with the classic psychedelics or hallucinogens.
 
 MDMA is typically taken by mouth. It's produced in hydrochloride (HCl) salt form as a white to off-white crystalline powder, and all stated masses are masses of the HCl form.#footnote[MDMA HCl crystals are usually hydrated; they absorb small amounts of water from the air and the crystals may not be fully dried at the end of manufacturing~@kranenburgHydration. In my understanding, illegal MDMA is measured by the hydrated mass instead of the pure MDMA HCl mass.] The average half-life is 9 hours in healthy individuals~@straumann2024racemic. On average, subjective effects become strong around minute 45, reach a maximum around hour 1.5--2, but last only until hour 5~@straumann2024racemic because of rapidly developing tolerance~@farreTolerance.
 
@@ -970,7 +966,9 @@ Storage of MDMA is simple because it is stable in water, though this has only be
 <acuteEffects>
 #textcite(<liechtiGender>) measured side effects during a session and 24 hours afterward, which I list in @table:sideeffects. These side effects can last up to 3 days. Free access to water during sessions commonly causes mild hyponatremia, and this may have exacerbated some effects~@atilaHyponatremia. #textcite(<colcott2024side>) additionally reported non-cardiac chest pain/discomfort.
 
-#textcite(<studerus2010psychometric>) analyzed acute alterations in consciousness that I report in @consciousEffects. I compare the effects of MDMA with ketamine and psilocybin to provide useful reference points to people who understand those experiences. See the _Subjective Effects_ section of #textcite(<effectindex>) for more detailed descriptions of the effects MDMA can produce.
+#textcite(<studerus2010psychometric>) analyzed acute alterations in consciousness that I report in @consciousEffects. I compare the effects of MDMA with ketamine and psilocybin to provide useful reference points to people who understand those experiences.
+
+#textcite(<erowidMDMA>) provides another useful list of effects.
 
 Some of the symptoms in these studies may be caused by the activation of stuck schemas and consequent defense cascade activation (see @sec:defensecascade) rather than MDMA itself. Both studies used participants who were not mentally ill, but most people have stuck schemas that wouldn't be classified as mental illness. Also, extensive reconsolidation causes a period of exhaustion called a therapy hangover. There is no data on the phenomenon, but it is commonly believed to last from a few hours to a couple of days.
 
@@ -1103,20 +1101,22 @@ I am not aware of these effects causing major problems in therapeutic contexts, 
       xlabel: [Factors],
       ylabel: [% of Scale Maximum],
       ylim: (0, 55),
-      legend: (position: top + right),
+      // Shifted left so it does not hide psilocybin's ~50% elementary-visual point.
+      legend: (position: top + right, dx: -2.1cm),
       xaxis: (
         ticks: subscales.enumerate().map(((i, name)) => (i + 1, tick-label(name))),
         subticks: none,
       ),
-      // MDMA takes the link (plum blossom) red; a deep teal and an ochre complement it
-      // and stay distinct in lightness for color-blind readers.
+      // MDMA takes the link (plum blossom) red; a deep teal and an ochre complement it.
+      // Distinct marker shapes keep the series apart for color-blind readers and in
+      // grayscale (ochre and red converge under deuteranopia).
       ..(
-        ("Psilocybin", rgb("#c8901a")),
-        ("Ketamine", rgb("#1f6f78")),
-        ("MDMA", link-color),
-      ).map(((group, color)) => {
+        ("Psilocybin", rgb("#c8901a"), "^", 5pt),
+        ("Ketamine", rgb("#1f6f78"), "s", 4pt),
+        ("MDMA", link-color, "o", 4.5pt),
+      ).map(((group, color, mark, size)) => {
         let s = series-for(group)
-        lq.plot(x, s.y, yerr: s.yerr, label: group, color: color, stroke: none, mark: "o", mark-size: 4pt)
+        lq.plot(x, s.y, yerr: s.yerr, label: group, color: color, stroke: none, mark: mark, mark-size: size)
       }),
     )
   },
@@ -1170,7 +1170,7 @@ Because effects depend on body mass~@studerusResponse, I don't recommend the fix
 <my-recommendations>
 I think either set of doses is a reasonable starting point; a handful of higher-dose sessions is not likely to have significant negative effects, and the mental health benefits can be large~@mitchellMDMAClinicalTrial2@mitchellMDMAClinicalTrial. Longer-term use of higher doses may also occasionally be worthwhile for individuals for whom lower doses and other therapeutic modalities do not work well.
 
-As a matter of precaution under uncertainty, *I strongly recommend finding your minimum effective dose* if you're planning more than a handful of sessions. First, establish an effective MDMA therapy routine and gain a good sense of how your sessions work. Then you might reduce your total dose by 10% each session until you notice sessions becoming less helpful. Judge a dose's effectiveness a few weeks after the session, once the afterglow has ended and you have stabilized to a new baseline. I think this small reduction is unlikely to waste a valuable session by making it completely ineffective. If a session is notably unproductive, you can take an appropriate booster dose to return to your previous effective dose.
+As a matter of precaution under uncertainty, *I strongly recommend finding your minimum dose that is still strongly effective* if you're planning more than a handful of sessions. First, establish an effective MDMA therapy routine and gain a good sense of how your sessions work. Then you might reduce your total dose by 10% each session until you notice sessions becoming less helpful. Judge a dose's effectiveness a few weeks after the session, once the afterglow has ended and you have stabilized to a new baseline. I think this small reduction is unlikely to waste a valuable session by making it completely ineffective. If a session is notably unproductive, you can take an appropriate booster dose to return to your previous effective dose.
 
 You could also start by cutting the booster dose and then continuing with a 10% decrease on the single remaining dose in subsequent sessions. In my experience, a single initial dose often provides enough working time to get me to the therapy hangover limit. If therapy hangover is the limiting factor, then a higher dose or booster dose may not add much benefit.#footnote[It's conceivable that a booster dose could push someone through their single-dose therapy hangover limit, but that would also result in even higher levels of post-session therapy hangover.]
 
@@ -1190,7 +1190,7 @@ That being said, even mild-to-moderate amounts of harm are worth minimizing when
 - #textcite(<mithoeferRETRACTEDARTICLEMDMAassisted2019>) didn't find any statistically significant, lasting cognitive issues across a set of clinical trials totaling 54 participants who received two sessions, largely with a total dose of 112.5--187.5\u{202F}mg per session#footnote[Ten percent of participants declined the second optional dose. Their total dose would have been 75--125\u{202F}mg.].
 - #textcite(<guckerEffectsEcstasyMDMA2000>) found no statistically significant alterations in serotonin binding sites in the brain 4 weeks after a single 1.5\u{202F}mg/kg dose using positron emission tomography.
 - #textcite(<baggottSupplements>) didn't see any elevated markers of oxidative stress in urine with doses of 1.5\u{202F}mg/kg. Thus, that dose might not deplete antioxidants at all, and safe spacing for oxidation could be a nonissue.
-- I used the LLM Claude Opus 5 in a custom harness to review the research on MDMA oxidation and the body's antioxidant defenses and model how long it takes for antioxidants in the serotonin system to recover from MDMA (presuming the dose actually causes depletion). Since little research has investigated this in humans, Opus gathered the data that does exist in the literature, then estimated a plausible range of values for each parameter for human therapeutic contexts. It then calculated different values of safe spacing from many combinations of those parameters. Ninety-five percent of its estimates fell between 1~week and 12~weeks, with the median estimate being 4.7~weeks. The estimates covered a range of doses from 1.5 to 3.0\u{202F}mg/kg, and using a 1.5\u{202F}mg/kg dose would push the median lower. The report, including source code and bibliography, is available on my #link("https://github.com/groeneveld/mdma-guide/blob/main/auxillaryFiles/antioxidant-spacing.pdf")[GitHub].
+- I used the LLM Claude Opus 5 in a custom harness to review the research on MDMA oxidation and the body's antioxidant defenses and model how long it takes for antioxidants in the serotonin system to recover from MDMA (presuming the dose actually causes depletion). Since little research has investigated this in humans, Opus gathered the data that does exist in the literature, then estimated a plausible range of values for each parameter for human therapeutic contexts. It then calculated different values of safe spacing from many combinations of those parameters. Ninety-five percent of its estimates fell between 1~week and 12~weeks, with the median estimate being 4.7~weeks. The estimates covered a range of doses from 1.5 to 3.0\u{202F}mg/kg, and constraining it to a 1.5\u{202F}mg/kg dose would push the median lower. The report, including source code and bibliography, is available on my #link("https://github.com/groeneveld/mdma-guide/blob/main/auxillaryFiles/antioxidant-spacing.pdf")[GitHub].
 
   Since I don't have the knowledge to verify its model, I took extra care to implement quality assurance safeguards:
   - All cited papers were read in full.
@@ -1207,7 +1207,9 @@ Frequent sessions may also cause long-term tolerance, sometimes called "losing t
 
 The 4-week spacing used in the phase III trials~@mitchellMDMAClinicalTrial might be a reasonable starting point, though longer spacing is okay too.#footnote[The sparsity of data means that well-informed people with different risk tolerances and starting assumptions will disagree on what a reasonable starting spacing is.] From there, I recommend establishing an effective MDMA therapy routine and gaining a good sense of how your sessions work. If you feel that a shorter spacing would benefit you and your spacing is longer than 4 weeks, you might reduce your spacing by 25% after every one or two sessions until you notice sessions becoming less helpful. Judge helpfulness a few weeks after the session, once the afterglow has ended (see @afterglow) and you have stabilized at a new baseline. I think a 25% spacing reduction is unlikely to waste a valuable session by making it completely ineffective.
 
-That procedure only measures short-term tolerance. You may not be able to notice when you start to accrue oxidative damage, so I recommend the 4-week spacing as a minimum. Some people might decide to risk shorter spacing if they think the tradeoffs of their particular situation justify it.
+That procedure only measures short-term tolerance. You may not be able to notice when you start to accrue oxidative damage, so I recommend the 4-week spacing as a minimum when using 1.5\u{202F}mg/kg. Some people might decide to risk shorter spacing if they think the tradeoffs of their particular situation justify it. Higher doses likely need longer spacing.
+
+Four-week spacing with 1.5\u{202F}mg/kg total doses doesn't necessarily contradict the commonly used "three-month rule" created by Ann Shulgin~@shulginThreeMonth. Ann could have assumed higher doses; they used 400\u{202F}mg every week at one point~@nuwerLove.
 
 See #prosecite(<baggottSerotonin>) for further discussion of tolerance and oxidative stress.
 
@@ -1290,7 +1292,7 @@ I know that some people have enough resources, skill, and slack to use solo MDMA
 Practitioners should be able to accurately identify each of the following conditions and have a plan to either manage them or get the client to an appropriate higher level of care. I rank these according to my impression of risk, starting from the most significant. See @sectionManagement and @crazy for management recommendations and when and where to seek additional care.
 
 === Symptom Worsening
-Temporary symptom worsening is a common and healthy occurrence in therapy (see @sec:complex). However, if it is intense enough and not managed well, it can severely interfere with your life.
+Temporary symptom worsening is a common and healthy occurrence in therapy when managed well (see @sec:complex). Anecdotal reports suggest that mild-to-moderate symptom worsening lasting days or weeks following an MDMA therapy session is common, and more severe and persistent worsening is rare.
 
 I think that MDMA therapy tends to produce stronger symptom worsening and more rapid therapeutic progress than traditional psychotherapy. Severe trauma, a diagnosis of mental illness, and strongly non-secure attachment are probably risk factors. People are sometimes not explicitly aware they have gone through severe trauma. This may happen if the abuse didn't involve any dramatic events, it was explained away as cultural tradition, it happened during the period of childhood amnesia, or it's not remembered for another reason. The therapeutic alliance (see the #citetitle(<BRWAIdownload>) for an assessment scale) is a moderate mitigating factor when working with a mental health practitioner~@fluckiger2018alliance.
 
@@ -1391,7 +1393,7 @@ MDMA is a moderately scarce resource because of the unclear risk that frequent o
 
 If you want to progress as quickly as possible, I recommend maxing out on reconsolidation exercises whenever you have the time. There are two difficulties to consider, though. First, while you might be able to achieve 2 hours of active reconsolidation a day, that will also create multiple additional hours of therapy hangover. Second, reconsolidation exercises typically require some additional time for the overhead of figuring out what your stuck schemas are and finding mismatches, not to mention all the other tasks involved in practitioner-guided therapy.
 
-Try to develop techniques that require less overhead, like those in the Meditation and General Purpose Techniques bullets in @reconsolidationTools, or the first example in @internalizedReports.
+Try to develop techniques that require less overhead, like those in the Meditation and General Purpose Techniques bullets in @reconsolidationTools, or the first example in @internalizedReports. Developing the skill of easy reconsolidation of any stuck schema lets you do more therapy with less work. It also enables more reconsolidation in the moment rather than waiting for a weekly therapy session. For instance, you might have a recurring stuck, painful conflict with someone. Instead of going through the same conversational ruts that you always do, you could just pause the conversation and start reconsolidating with the other person there or not. It usually won't work quickly, but it actually delivers progress, unlike the normal mode of getting caught up in your emotions and reactions.
 
 In my experience, and in that of one person I know, the therapy hangover resolves before you wake up if you reconsolidate right before going to sleep. That minimizes the amount of time you feel exhausted.
 
@@ -1424,7 +1426,7 @@ It may be especially productive to schedule sessions when you have a few hours o
 <working-with-or-without-a-practitioner>
 == Practitioner Guidance vs. Self-Guidance
 <professionalVSSelf>
-MDMA therapy can be safe and effective in a wide variety of contexts, including therapist-guided sessions with pre- and post-session support~@mitchellMDMAClinicalTrial2@mitchellMDMAClinicalTrial, do-it-yourself couples therapy~@colbertEvenings, and solo therapy~@hillsSolo. Unfortunately, to my knowledge, there is almost no evidence regarding what level of support is appropriate in any particular case. I rely on my experience and anecdotal evidence for the following information and recommendations. I start out discussing factors that favor either practitioner or self-guidance then make a set of recommendations.
+MDMA therapy can be safe and effective in a wide variety of contexts, including therapist-guided sessions with pre- and post-session support~@mitchellMDMAClinicalTrial2@mitchellMDMAClinicalTrial, do-it-yourself couples therapy~@colbertEvenings, and solo therapy~@hillsSolo. Unfortunately, to my knowledge, there is almost no evidence regarding what level of support is appropriate in any particular case. I rely on my experience and anecdotal evidence for the following information and recommendations. I start by discussing factors that favor either practitioner or self-guidance, then make a set of recommendations.
 
 === Factors Favoring Practitioner Guidance
 <factors-favoring-practitioner-guidance>
@@ -1448,23 +1450,24 @@ Scheduling is easier when you don't need to find a day when your practitioner is
 
 Self-guidance may be the only option for those who have been traumatized by mental health practitioners or who don't trust them.
 
-I suspect that access to a high-quality trip sitter improves the risk and efficacy of MDMA therapy in many cases. Sitters aren't replacements for practitioners, but could make effective solo sessions significantly more accessible. The sitter should be trustworthy, empathetic, and emotionally non-reactive~@thalSitter.
+I suspect that access to a high-quality trip sitter improves the safety and efficacy of MDMA therapy. Sitters aren't replacements for practitioners, but could make effective solo sessions significantly more accessible. The sitter should be trustworthy, empathetic, and emotionally non-reactive~@thalSitter.
 
-As discussed in @suicideCops, some licensed practitioners may call the cops on you if they think you are at high risk of imminent suicide, hurting someone, or are so psychotic that you might do one of the former accidentally. Involuntary commitment can be traumatizing and often actually _increases_ the risk of suicide and hurting other people.
+As discussed in @suicideCops, some licensed practitioners may call the cops on you if they think you are at high risk of imminent suicide or hurting someone, or you are so psychotic that you might do one of the former accidentally. Involuntary commitment can be traumatizing and often actually _increases_ the risk of suicide and hurting other people.
 
-Practitioners who are ethical and skilled but whose style or personality are not a good match for you should be easy to approach about this mismatch. They might even recommend any colleagues who they think would be a better match. The risks inherent in working with an ethical and skilled practitioner who you don't match well with mostly involve wasted time and money. However, the risks of unethical or unskilled practitioners can include
+Practitioners who are ethical and skilled but whose style or personality is not a good match for you should be easy to approach about this mismatch. They might even recommend colleagues who they think would be a better match. The risks inherent in working with an ethical and skilled practitioner who you don't match well with mostly involve wasted time and money. However, the risks of unethical or unskilled practitioners can include
 - emotional, physical, financial, or sexual abuse
 - unnecessary dependence on the practitioner
 - increased risk of overwhelming symptom worsening
-- demoralizing ineffective treatment
-- false beliefs of abuse~@Scoboria07022017 or false beliefs about how trauma and mental illness work
+- demoralizing, ineffective treatment
+- false beliefs of abuse~@Scoboria07022017
+- false beliefs about how trauma and mental illness work
 
 === Recommended Models
 <recommended-models>
-- Start off with a practitioner who is MDMA-trained or personally experienced with the complexities of MDMA therapy. Transition to self-guided sessions with as-needed therapy sessions with your provider when you and your clinician collaboratively decide that you sufficiently understand the process of MDMA therapy and can handle difficulties by yourself or with a sitter.
+- Start off with a practitioner who is MDMA-trained or personally experienced with the complexities of MDMA therapy. Transition to self-guided sessions with as-needed therapy with your provider when you and your clinician collaboratively decide that you are ready.
 
   _I think this is the ideal model for most people who can access a skilled, ethical, affordable, and well-matched provider. It offers dramatically lower costs than continually working with a provider, and there are numerous anecdotal reports of people (including myself) finding it safe and effective._
-- Work with a non-MDMA-trained practitioner and collaboratively assess your readiness with them. You might read @psychologicalRisks together. If your reward/risk ratio is high enough, you then self-guide all your medicine sessions while maintaining as-needed therapy sessions with your clinician. You also use high-quality resources to educate yourself on the nuances of effective and safe MDMA therapy and use a high-quality sitter as appropriate, which includes at least the first several sessions.
+- Work with a non-MDMA-trained practitioner and collaboratively assess your readiness with them. You might read @psychologicalRisks together. If your reward/risk ratio is high enough, you self-guide all your medicine sessions while maintaining as-needed therapy sessions with your clinician. You also use high-quality resources to educate yourself on the nuances of effective and safe MDMA therapy and use a high-quality sitter as appropriate, which includes at least the first several sessions.
 
   _I think this model is more difficult and riskier than the previous option, but still reasonable for most people who can't access the right provider or already have a trusted non-MDMA-trained provider._
 - Self-guide all your sessions and do all of your own between-session work, perhaps talking about your healing journey with emotionally skilled friends or friends skilled in safely using MDMA for healing. You also read high-quality literature on trauma healing and MDMA therapy (like this book) and use a trusted sitter for at least the first few sessions unless you have prior experience with psychedelics.
@@ -1518,10 +1521,10 @@ MDMA is not inherently therapeutic; the effects of a session depend on your mind
 === Setting
 <setting>
 - Sessions generally start in the morning because MDMA's stimulant effect can prevent sleeping when done later in the day~@berro2018acute.
-- Some people experience nausea, so avoiding eating before the session or only eating a light meal a few hours prior is helpful~@colcott2024side. Taking medicine with food also delays the onset of the effect.
-- Prepare a light meal or snack to eat a few hours after the initial dose. MDMA can make processed or oily food taste worse#footnote[MDMA seems to deactivate cravings, so you're left with the actual present-moment sensations of eating, which are unpleasant for many foods.] but fruit is famously good.
+- Some people experience nausea, so avoiding eating before the session or only eating a light meal a few hours prior is best~@colcott2024side. Taking medicine with food also delays the onset of the effect.
+- Prepare a light meal or snack to eat a few hours after the initial dose. MDMA can make processed or oily food taste worse#footnote[I hypothesize that MDMA deactivates mental cravings, so you're left with the actual present-moment sensations of eating, which are often unpleasant.], but fruit is famously good.
 - Only drink a maximum of 0.5\u{202F}L of water during the session unless you need to replace a lot of sweat, as discussed in the Medical Risks subsection of @sec:safety.
-- #metadata("anchor") <contextexpansion> Once you're experienced with MDMA therapy, carefully expanding your session environment to include triggers could help focus your reconsolidation on that issue. If you have dog trauma, you could pet a dog who you know won't act aggressively and whose human is nearby to manage them if you feel like the experience is too overwhelming.
+- #metadata("anchor") <contextexpansion> Once you're experienced with MDMA therapy, carefully expanding your session environment to include triggers could help focus your reconsolidation on that issue. If you have dog trauma, you could pet a dog who you know won't act aggressively and whose human is nearby to manage them if you feel like the experience is too overwhelming. Anecdotal reports indicate that lots of people have healing experiences dancing at clubs or walking in nature.
 - Solitude, except for a trusted and experienced practitioner or sitter, promotes inward focus. Your session environment should also be comfortable and safe.
 - A sitter can help with logistics, listen to your feelings, or handle mundane events like someone knocking at the door~@thalSitter. They can also help you stay on task if you get distracted. Sitters should possess trustworthiness, emotional non-reactiveness, and empathy. Interacting with strangers may cause problems if they do not understand what is happening.
 - Pets can be a source of comfort but shouldn't be distracting.
@@ -1799,18 +1802,20 @@ Whether or not you can corroborate an episodic memory, I suggest focusing on any
 
 I recommend #textcite(<psychedelicrecoveredmemory>) for a nuanced guide on psychedelics and remembering previously forgotten events.
 
+// All momory-like experiences are present-moment
+
 === Session Included Unusual Elements Not Mentioned Here
 Abundant anecdotal reports show that MDMA can produce an array of unusual effects. I'm not sure what to make of any that are not covered in this book. You'll have to experiment or ask other people. Try #link("www.reddit.com/r/mdmatherapy").
 
 === Changes in Senses of Self, Existence, or Spirituality
 <selfinsight>
-Some experiences---particularly meditation, psychedelics, and MDMA---can destabilize your mental model of self~@ingramMDMA@ingram2018mastering. Many contemplative traditions frame the durable experiential shifts that this destabilization can lead to---especially non-duality and the elimination of specific types of hard-to-define, but pervasive unsatisfactoriness or suffering---as important and positive.#footnote[Most traditions include other, seemingly mythologized, characteristics~@ingram2018mastering that I find unconvincing and unverifiable.] These traditions (traditionally religious groups, but increasingly secular) have established practices, largely different forms of meditation, for starting and deepening the shifts.
+Some experiences---particularly meditation, psychedelics, and MDMA---can destabilize your mental model of self~@ingramMDMA@ingram2018mastering. Many contemplative traditions frame the durable experiential shifts that this destabilization can lead to---especially non-duality and the elimination of specific types of hard-to-define, but pervasive unsatisfactoriness or suffering---as important and positive.#footnote[Most traditions include other, seemingly mythologized, characteristics~@ingram2018mastering that I find unconvincing and unverifiable. I suspect that some differences in claimed results between teachers may also be due to differences in what they practice. Different practices could lead to different effects.] These traditions (traditionally religious groups, but increasingly secular) have established practices, largely different forms of meditation, for starting and deepening the shifts.
 
 Contemplative traditions frame some challenging experiences as temporary (when properly handled) but legitimate periods during the shifts, whereas others are not considered part of the process. #textcite(<lindahlDifferential>) surveyed teachers about which are which. As #textcite(<lindahl2017varieties>, supplement: [p. 25]) discusses, "what is categorized as 'progress' versus 'pathology' may differ across traditions, lineages, or even teachers."
 
 Inadvertently starting the shifts with MDMA may be confusing since you may not expect it or know what it is, and you may not even want it. Additionally, many practices aiming toward deepening the shifts involve processing large amounts of existential fear, which can be destabilizing~@ingram2018mastering. Regardless of whether you proceed with the shifts or attempt to rebuild your sense of self, I think that it is essential to stabilize adverse symptoms if they are overwhelming or preventing you from accomplishing critical tasks in your life.
 
-I suspect that ordinary, trauma-related stuck schemas can be intertwined with these experiential shifts, so different people may need to either delay contemplative work until their mental health is improved or do both projects at once.
+I speculate that ordinary, trauma-related stuck schemas can be intertwined with these experiential shifts, so different people may need to either delay contemplative work until their mental health is improved or do both projects at once.
 
 Below is a set of resources for dealing with adverse effects that I have seen others endorse but have mostly not vetted myself:
 - #textcite(<cheetahHouse>) provides consultations to help people reduce adverse symptoms from meditation (psychedelics and MDMA can play similar roles). They also provide abundant educational information.
@@ -1821,28 +1826,31 @@ Below is a set of resources for dealing with adverse effects that I have seen ot
 - #textcite(<imhu>)
 - #textcite(<aciste>)
 
-Here are several resources for progressing the shifts; I have not read most of them but know they are well-regarded by a range of practitioners. I want to highlight that even the secular works are often heavily loaded with spiritual meaning and promises that are not verifiable.
+Here are several resources for continuing the shifts; I have not read most of them but know they are well-regarded by a range of practitioners. I want to highlight that even the secular works are often heavily loaded with spiritual meaning and promises that are not verifiable.
 - #prosecite(<kornfield1993path>) is a Buddhist modernist guide suitable for beginners.
 - #prosecite(<gunaratanaPlain>) is an introductory Buddhist (Theravada) modernist Vipassana meditation manual.
 - #prosecite(<burbea2014seeing>) is a nontraditional, non-modernist Buddhist resource for those with a basic understanding of mindfulness.
-
-// Commented out in the LaTeX edition (original LaTeX):
-// \item \prosecite{yatesTMI} is a secular Buddhist step-by-step guide that claims it is particularly useful to deepen an existing meditation practice.
 - #prosecite(<ingram2018mastering>) is a secular Buddhism-based technical manual. I appreciate its demythologization of many traditional accounts.
 - #prosecite(<sayadaw2016manual>) is a comprehensive traditional Theravada Buddhist text for experienced practitioners.
 
-Non-Buddhist-inspired works are less common and I'm not familiar with them. There is the Christian movement of Centering Prayer; Sufi dhikr and muraqaba; ecstatic/prophetic Kabbalah and hitbonenut in Judaism; Jainism; zuowang and possibly neidan in Taoism; Rāja yoga; and Advaita Vedanta.
+Non-Buddhist-inspired works are less common and I'm not familiar with them. A bit of searching turned up Christian Centering Prayer and the three stage path of Eastern Orthodoxy and Catholicism; Sufi dhikr and muraqaba; ecstatic/prophetic Kabbalah and hitbonenut in Judaism; Jainism; zuowang and possibly neidan in Taoism; Rāja yoga; and Advaita Vedanta.
 
 As with therapy, working with a teacher can be helpful. Also like therapeutic relationships, it's important that your teacher is well-matched to your needs and trained in mental health~@canbyTeachers. You might even use the #citetitle(<BRWAIdownload>) to evaluate your alignment.
 
 #lead[Working theory]
 In my interpretation of #textcite(<ingram2018mastering>), people's default mental model categorizes the self as in some way permanent and fundamentally separate from everything not-self: other people, objects, and so on. Like many sets of schemas, this model is useful but somewhat inaccurate, with painful side effects.
 
-Many people (e.g., atheists) have abstracted beliefs about the self being ephemeral and part of the same causal universe as everything else, but this isn't the important model here. The abstract one coexists with, and is dissociated from, the dualistic model that drives much of daily experiential reality.
+Many people (e.g., atheists) have abstracted beliefs about the self being ephemeral and part of the same causal universe as everything else, but this isn't the important model here. The abstract one coexists with, and is dissociated from, the dualistic model that drives daily experiential reality.
 
-Facilitating the update from dualistic to non-dual schemas works similarly to how most schema updating works: you pay close attention to contradictory or nuance-adding evidence. In meditation, this involves looking closely at your mental sensations. Eventually you internalize how the sensations (and implicitly the schemas generating them) that make up your sense of self are just like all the other sensations and models: impermanent and not fundamentally separate from the rest of the universe.
+Facilitating the update from dualistic to non-dual schemas works similarly to how most schema updating works: you pay close attention to contradictory or nuance-adding evidence while feeling sufficienty safe or open to the experience. In meditation, this involves looking closely at your mental sensations. Eventually you internalize how the sensations (and implicitly the schemas generating them) that make up your sense of self are just like all the other sensations and models: impermanent and not fundamentally separate from the rest of the universe.
 
 It's not fully clear to me how that shift also facilitates the commonly reported reductions of specific kinds of unsatisfactoriness or suffering. Perhaps the constant mismatch between model and reality creates dissonance. This is usually not a significant issue for models that are only small parts of our mental life, but our self is core to our mental life, and we are quite attached to it. Dissonance there would be a significant problem that might not be resolvable without a major, difficult update of wide swaths of schemas.
+
+=== Disappointment That Life Doesn't Always Feel Like It Does on MDMA
+<disappointment>
+This feeling might be divided into two categories. The first is wanting to be healed or emotionally safe. Continued reconsolidation will gradually deliver this, provided that stuck schemas are the issue~@eckerUnlocking. The second is missing the special qualities of MDMA, like "everything is okay just as it is" (my words) or the vividness, realness, and beauty of many sensations~@erowidMDMA@eisnerStory. These qualities can also include the absence of ever-present layers of existential disconnection, rumination, and unnecessary aversion to discomfort. I'm not sure to what extent these qualities are achievable without being on MDMA or psychedelics. Meditation manuals that discuss similar states disagree on whether they can be transient, constant, or temporary but recallable on demand~@ingram2018mastering@burbea2014seeing@kornfield1993path@sayadaw2016manual@youngScience@goenkaLiving. The confusion might come from different authors using different words for subtle, inexplicable phenomena; misrepresenting their experience; uncritically repeating dogma; or reporting the outcomes of different types of practices.
+
+Using MDMA more frequently or with higher doses is usually not sustainable. The positive effects decrease and the negative effects increase~@beckPursuit.
 
 == Afterglow
 <afterglow>
@@ -1899,21 +1907,29 @@ Here are various practices and medicines I think are particularly useful.#footno
   Numerous individual therapists offering psychedelic integration services are also easily found with a web search for "psychedelic integration directory." #link("www.reddit.com/r/mdmatherapy") also maintains a list of practitioner directories and referral services in the sidebar (on the new Reddit; not old.reddit.com).
 
   Coherence therapy is one of the few therapeutic frameworks explicitly grounded in the principles of memory reconsolidation~@eckerUnlocking. I recommend #prosecite(<lesswrongCoherenceTherapy>) for an introduction to the framework. Interested readers can follow up with #prosecite(<eckerUnlocking>). A directory of trained therapists is maintained at #textcite(<coherenceDirectory>).
-- *Meditation:* Meditation was the tool most commonly reported as helpful for post-psychedelic difficulties by the individuals experiencing prolonged post-psychedelic difficulties in #textcite(<robinson2024coming>). Psychedelic therapy practitioners also rate it as highly beneficial~@argyri2025practitioner.
+
+- *Meditation:* Meditation was the tool most commonly reported as helpful for post-psychedelic difficulties by the individuals experiencing prolonged post-psychedelic difficulties in #textcite(<robinson2024coming>). Psychedelic therapy practitioners also rate it as highly beneficial~@argyri2025practitioner. Neither study stated what type of meditation they were talking about.
 
   Avoidance and muting of distressing but contradictory information are some of the primary mechanisms that maintain stuck schemas over time. I suspect that daily practices of deliberate non-avoidance, like some types of meditation, can facilitate reconsolidation. #prosecite(<rain>) is the kind of meditation that I expect would do this.
 
-  Certain meditative practices are explicitly promoted for their capacity for what seem like reconsolidation, though they don't use that term. For instance, #textcite(<goenkaLiving>, supplement: [ch. 8]) describes how you can permanently dissolve any old conditioned reaction by bringing sufficiently developed awareness and equanimity to the mental and phsycial sensations that the conditioning produces. #textcite(<youngScience>, supplement: [ch. 5]) states that "old material gets worked through by pouring clarity and equanimity into the experience of the moment. That clarity and equanimity percolate down into the subconscious and give the subconscious what it needs to resolve/dissolve its issues." Both books provide instructions for strengthening the faculties of awareness, clarity, and equanimity.
+  Certain meditative practices are explicitly promoted for their capacity for what looks like reconsolidation, though they don't use that term. For instance, #textcite(<goenkaLiving>, supplement: [ch. 8]) describes how you can permanently dissolve any old conditioned reaction by bringing sufficiently developed awareness and equanimity to the mental and phsycial sensations that the conditioning produces. #textcite(<youngScience>, supplement: [ch. 5]) states that "old material gets worked through by pouring clarity and equanimity into the experience of the moment. That clarity and equanimity percolate down into the subconscious and give the subconscious what it needs to resolve/dissolve its issues." Both books provide instructions for strengthening the faculties of awareness, clarity, and equanimity. It's interesting that these faculties are very similar to the qualities of MDMA.
 
   It's important to note that many meditative practices and attainments do not facilitate reconsolidation. It's entirely possible to attain varying levels of non-duality while your psychological issues continue to cause major problems for you and those around you~@ingram2018mastering@welwoodBypass.
 
-  I've noticed that most of the meditation literature is focused on dereifying self rather than dissolving specific stuck schemas, and when they do discuss the latter, it's often mixed in with discussion of dereification. You may have to experiment to figure out how to tune meditation for reconsolidation. I suspect that you may have to apply the awareness, clarity, and equanimity while simultaneously activating your stuck schemas.
+  I've noticed that most of the meditation literature is focused on dereifying self rather than dissolving specific stuck schemas, and when they do discuss the latter, it's often mixed in with discussions of dereification. You may have to experiment to figure out how to tune meditation for reconsolidation. I suspect that you have to apply the awareness, clarity, and equanimity while simultaneously activating your stuck schemas.
 
-  #metadata("anchor") <increasingAttention> Increasing attention and non-avoidance in the days to weeks following an MDMA therapy session may be especially productive for two reasons. First, some people report a 1--2~week afterglow period (see @afterglow) where reconsolidation exercises feel easier. Second, MDMA-facilitated reconsolidation reduces the strength of the elements reinforcing stuck states of mental illness (see @sec:complex). The brain's natural updating process might now have the capacity to make further shifts as long as attention is devoted to your stuck schemas. I suspect that this is one reason why MDMA therapy practitioners commonly recommend clients take time after a session for _integration_ activities. These include meditation, yoga, journaling, making art about feelings, walking in nature to spend time with yourself, massage, listening to a recording of your session, singing, dancing, and breathing exercises~@mithoeferManual.
+  Large quantities of meditation can have unintended effects (see @selfinsight).
+
+ - *Integration:* #metadata("anchor") <increasingAttention> Increasing attention and non-avoidance in the days to weeks following an MDMA therapy session may be especially productive for two reasons. First, some people report a 1--2~week afterglow period (see @afterglow) where reconsolidation exercises feel easier. Second, MDMA-facilitated reconsolidation reduces the strength of the elements reinforcing stuck states of mental illness (see @sec:complex). The brain's natural updating process might now have the capacity to make further shifts as long as attention is devoted to your stuck schemas. I suspect that this is one reason why MDMA therapy practitioners commonly recommend clients take time after a session for _integration_ activities. These include meditation, yoga, journaling, making art about feelings, walking in nature to spend time with yourself, massage, listening to a recording of your session, singing, dancing, and breathing exercises~@mithoeferManual.
+
+  Integration has no generally accepted definition~@bathje2022Integration. Some people likely disagree with how I'm using it.
+
 - *General purpose techniques:* These techniques reconsolidate a wide range of stuck schemas:
   - Feel your feelings without trying to reduce, control, or escape them.
   - Juxtapose the stuck schema, which usually predicts imminent threat, with reminders of the present moment, which provides evidence that you are not in danger. The reminder is anything that keeps you partially focused on the present moment, like bird song, the feel of your hands in the dirt, etc. Switch focus between the reminder and the schema as needed to keep both active at the same time.
+
 - *Ideal parent figure method:* #metadata("anchor") <def:ipf> This is frequently recommended for attachment issues~@brownAttachmentDisturbances, and I suspect it facilitates reconsolidation. The dense textbook #textcite(<brownAttachmentDisturbances>) contains thorough descriptions and instructions, though videos are also easily found online.
+
 - *Internalized MDMA therapy:* Anecdotal reports indicate that it's possible to internalize the process of MDMA therapy and use that for reconsolidation. If the reports in @internalizedReports are typical of the phenomenon, the process of developing the skill follows this trajectory:
   + People discover a source of deep inner safety during an MDMA session.
   + They reactivate (purposefully or accidentally) this inner safety by using cues that are associated with that feeling during the MDMA session. For one person, this was doing the same kind of meditation that they did at the beginning of their MDMA session. For the other, it was vividly imagining the scene of their MDMA session: the feel of their bare feet on the tree trunk and lying on their back on the ground looking up at the tree.
@@ -1962,6 +1978,9 @@ The following support communities may understand what you are going through. I h
 - #link("https://www.reddit.com/r/CPTSD/"). This is applicable to most people with intense complex stuck schemas rather than just those formally diagnosed with CPTSD. The sidebar also links to a number of other related subreddits.
 - #textcite(<shineCollective>) offers support groups for those who are abused while on psychedelics, abused by psychedelic practitioners, or abused in psychedelic spaces.
 - #textcite(<peersupportgroup>) has a wealth of valuable information and an online peer support group.
+- #link("https://psychedelic.support/community") is a directory of community psychedelic integration groups.
+
+You can also search for "psychedelic integration circle" on the web.
 
 Local psychedelic and mental illness support groups are also available in many places. You might have to exercise caution about which friends, family, and mental illness support groups you open up to; hostility toward and misunderstanding of MDMA are widespread.
 
@@ -2301,8 +2320,8 @@ I propose considering beings that at least some major groups of people think hav
 - Yourself. Traumatized people often feel they are worthless.
 - Individuals you have hurt
 - Individuals who have hurt you
-- Groups of humans your group is in conflict with. Try the prompts in @socialPrompts.
-- Groups of humans you don't like or approve of, or whom you think have deeply wrong values. Try the prompts in @socialPrompts.
+- Groups of people your group is in conflict with. Try the prompts in @socialPrompts.
+- Groups of people you don't like or approve of, or whom you think have deeply wrong values. Try the prompts in @socialPrompts.
 - Humans geographically distant from you. Why does worth or obligations change or not based on physical distance? See #prosecite(<singer2017famine>).
 - Humans with cognition dramatically different from the typical adult: fetuses, young children, those with dementia, and those with severe cognitive disability
 - Nonhuman animals. A number of scientists and philosophers recently asserted in The New York Declaration on Animal Consciousness~@newYorkAnimal:
@@ -2316,7 +2335,7 @@ I propose considering beings that at least some major groups of people think hav
   ]
 
   #prosecite(<singerLiberation>) may be the most influential secular work on the inherent worth of animals and how they are treated in various contexts. It was written by a moral philosopher for a general audience and is quite readable. #prosecite(<scullyDominion>) is a conservative Christian book on the topic. #prosecite(<birchEdge>) goes into depth about uncertainty of which animals to consider.
-- Current or future artificial intelligences. This is far more uncertain than the previous categories and may depend on the specific architecture of an AI. Nonhuman vertebrate brains at least all function by neuron-based predictive processing. It's also much less clear what would cause a specific AI suffering. With nonhuman animals, we can safely assume they dislike physical pain and fear, and like food, among other things. An individual AI's self-reports of what they feel or like may or may not be accurate representations of their internal conscious state, if such a state even exists.
+- Artificial intelligences. This is far more uncertain than the previous categories and may depend on the specific architecture of an AI. Nonhuman vertebrate brains at least all function by neuron-based predictive processing. It's also much less clear what would cause a specific AI suffering. With nonhuman animals, we can safely assume they dislike physical pain and fear, and like food, among other things. An individual AI's self-reports of what they feel or like may or may not be accurate representations of their internal conscious state, if such a state even exists.
 
   See the podcast #prosecite(<birchPodcastAI>) for further discussion. #prosecite(<birchEdge>) (open access) goes into much more detail.
 
@@ -2347,7 +2366,7 @@ During the session, engage all your senses---press your bare feet into the soil;
 <beyond-mdma-therapy>
 Psilocybin sessions might durably increase feelings of nature-connectedness @forstmannPsilocybinNature. Psilocybin creates a more dramatically altered state of mind, is significantly more unpredictable than MDMA, and doesn't necessarily buffer difficult experiences with feelings of safety. If you try it, I strongly suggest starting with low doses, like 0.5\u{202F}g dried mushrooms.
 
-If you are interested in doing more to help preserve natural areas, I highly recommend #prosecite(<ritchie2024not>). It presents high-impact, evidence-based solutions that an individual can do and is neither overly optimistic nor pessimistic.
+If you are interested in doing more to help preserve natural areas, I highly recommend #prosecite(<ritchie2024not>). It presents the highest-impact, evidence-based solutions that an individual can do and is neither overly optimistic nor pessimistic.
 
 #metadata(none) <end>
 
@@ -2514,7 +2533,7 @@ Then after a further 300 hours of practice, reconsolidation started happening wi
 
 I later did more MDMA therapy sessions and gained a deeper understanding of the similarities and differences between MDMA therapy and internalized MDMA therapy. Both states of mind reconsolidate any stuck schema and function during panic, opioid dampening, and avoidance. Explicit understanding of schemas is much clearer on MDMA. During internalized MDMA therapy, I have a partial view of the schema. I'll notice the belief "I don't matter," for instance, along with anger. On MDMA I see the whole schema, which in that instance was "I'm angry that I don't matter to you. I'll die if I don't matter to you." Reconsolidation also seems much faster on MDMA, though it's hard to tell whether I'm spending a long time reconsolidating one "I don't matter" schema during internalized MDMA therapy or actually cycling through a number of "I don't matter" schemas. On MDMA it is much easier to distinguish between subtly different schemas.
 
-Avoidance, justification, projection, and identification are also much less active on MDMA. During a couples therapy session with my sober partner, I, on MDMA, was able to express my fears and angers (and reconsolidate the underlying schemas) as simple facts of my internal experience. Unlike in normal life, I wasn't trying to get her to do anything different or blame her for any of it. Much of the content was dark, but she said she didn't feel defensive because I wasn't making any of it about her.
+Avoidance, justification, projection, and identification are also much less active on MDMA. During a couples therapy session with my sober partner, I, on MDMA, was able to express my fears and angers (and reconsolidate the underlying schemas) as simple facts of my internal experience. Unlike in normal life, I wasn't trying to get her to do anything different or blame her for any of it. Much of the content was dark, but they said they didn't feel defensive because I wasn't making any of it about them.
 
 I've also noticed that I can reconsolidate different schemas on MDMA for unclear reasons. Once when I was in tonic immobility for a week, auto-reconsolidation was reconsolidating some schemas, but apparently not the ones causing the immobility. I did an MDMA therapy session and immediately confronted the "I'm dying right now" schemas causing the immobility. The session reconsolidated those schemas, and the immobility didn't return. It may be that avoidance was inhibiting me from confronting those schemas, and only MDMA let me do it.
 
@@ -2656,7 +2675,7 @@ As described in @internalizedReports, people sometimes internalize the process o
 
 Some people report using this state to update away stuck priors in the same way MDMA therapy can, though less intensely. Notably, one person reports that this process updates any stuck prior with none of the "overhead" associated with memory reconsolidation in conventional therapy. It also worked just as well in the presence of panic or dissociation, unlike traditional therapy. This is essentially the same process as MDMA therapy. Notably, for both individuals, the capacity for internalized MDMA therapy does not dissipate over time, as one might expect if it was a simple conditioned response.
 
-I think the _stillness_~@stockerConnectogen and "everything is okay just how it is" (anecdotal reports) that MDMA can facilitate are also strikingly reminiscent of the absence of Duḥkha, a Buddhist concept meaning unsatisfactoriness. In that model, a subtle identification with craving (a pull toward pleasant sensations) and aversion (a push away from unpleasant sensations), rather than mere preferences, creates a baseline level of suffering/Duḥkha. The involvement of identification also circles back to the Deidentification hypothesis. Perhaps MDMA can not only deidentify people from specific stuck schemas, but from craving and aversion themselves. See @selfinsight for further discussion. #textcite(<ingramMDMA>) has also noticed a related link.
+I think the _stillness_~@eisnerStory and "everything is okay just how it is" (anecdotal reports) that MDMA can facilitate are also strikingly reminiscent of the absence of Duḥkha, a Buddhist concept meaning unsatisfactoriness. In that model, a subtle identification with craving (a pull toward pleasant sensations) and aversion (a push away from unpleasant sensations), rather than mere preferences, creates a baseline level of suffering/Duḥkha. The involvement of identification also circles back to the Deidentification hypothesis. Perhaps MDMA can not only deidentify people from specific stuck schemas, but from craving and aversion themselves. See @selfinsight for further discussion. #textcite(<ingramMDMA>) has also noticed a related link.
 
 = Alternatives to MDMA
 <alternatives-to-mdma>
@@ -2701,7 +2720,7 @@ I think the following research questions are particularly interesting or relevan
 = Revision History
 <sec:revisions>
 #lead[Changes from version 6 to 7]
-Added the Issue Comes Back After What Feels Like Successful Reconsolidation and Not Accessing Any Memories of Traumatic Events troubleshooting sections. Partially rewrote #nameref(<sec:complex>), #nameref(<frequency>), #nameref(<sec:mechanism>), and #nameref(<selfinsight>) to improve rigor and clarity. Added #nameref(<theorySummary>). Split the term _avoidance_ into _avoidance_ and _muting_ to better categorize the phenomena based on mechanism. Did another, more thorough round of grammar editing through #nameref(<sec:safety>).
+Added the Issue Comes Back After What Feels Like Successful Reconsolidation and Not Accessing Any Memories of Traumatic Events troubleshooting sections. Partially rewrote #nameref(<sec:complex>), #nameref(<frequency>), #nameref(<sec:mechanism>), and #nameref(<selfinsight>) to improve rigor and clarity. Added #nameref(<theorySummary>) and #nameref(<disappointment>). Split the term _avoidance_ into _avoidance_ and _muting_ to better categorize the phenomena based on mechanism. Did another, more thorough round of grammar editing through #nameref(<sec:safety>).
 
 Finished removing Thomas Harper's content. I replaced their major section, How to Find a Practitioner, with a few paragraphs that link out to equivalent information written by other people.
 

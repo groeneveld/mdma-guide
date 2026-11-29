@@ -53,7 +53,7 @@ Symptom worsening is sometimes caused by experiences that feel like remembering 
 
 A standard, safe dose is 100 mg for body masses less than 60 kg (132 lb) and 125 mg for those heavier(Baggott, 2015; Liechti & Schmid, 2026). People over 75 years old also start with 100 mg. These doses can be adjusted if the standard dose doesn’t work for you. Low doses generally don’t work, and too high a dose might be so blissful that you can’t engage with your stuck schemas.
 
-Booster doses at half the strength of the initial dose are sometimes taken 1.5–2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions(Baggott, 2015). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, **gradually reduce the amount of MDMA you take to find your minimum effective dose.**
+Booster doses at half the strength of the initial dose are sometimes taken 1.5–2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions(Baggott, 2015). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, **gradually reduce the amount of MDMA you take to find your minimum dose that is still strongly effective.**
 
 The main activity is emotionally engaging with your issues. This often happens naturally when you just take MDMA and let yourself feel whatever comes up without trying to control the experience. If not much is happening or you’re spending your time thinking, try deliberately activating (triggering) your anxieties, depression, panic, etc., then staying with that feeling, whatever it is. If you have the right dose of MDMA and aren’t dissociating, those feelings should gradually dissipate as the schemas that create them update. If you don’t have a clear idea of your issues, pre-session journaling or therapy might help.
 
@@ -61,7 +61,7 @@ If you’re dissociating, Razvi & Elfrink (2020, p. 14) recommends “bringing b
 
 Post-session journaling, therapy, nature walks, and other introspective activities might help you further process your feelings.
 
-It’s common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It’s often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself and a therapy hangover can also last a few days.
+It’s common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It’s often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself can also last a few days.
 
 The Fireside Project offers a hotline to help people through challenging psychedelic experiences at [+1 (623) 473-7433](tel:+1%20(623)%20473-7433) in the USA. [tripsit.me/webchat](https://tripsit.me/webchat) is a chatroom available anywhere.
 
@@ -79,7 +79,7 @@ There are a few important factors when working with a guide, therapist, or other
 
 ## Medical, Psychological, and Drug Interaction Risks
 
-A limited course of MDMA therapy is generally well tolerated, but there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of these are best guesses based on sparse evidence.
+Drug-misuse experts consistently rank MDMA as significantly less harmful than marijuana and far less harmful than alcohol (Bonomo et al., 2019; Crossin et al., 2023; Nutt et al., 2010). However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence.
 
 **Always avoid (significant risk of death or irreversible damage):**
 
@@ -93,8 +93,8 @@ A limited course of MDMA therapy is generally well tolerated, but there are dang
 - a family or personal history of psychosis
 - a personal history of addiction to stimulants
 - a total dose over 2 mg/kg per session, especially across more than a handful of sessions
-- session spacing of less than 4 weeks
-- drugs, medications, supplements, herbs, and large doses of caffeine
+- session spacing of less than 4 weeks at 1.5 mg/kg per session. Higher doses likely increase safe spacing.
+- drugs, medications, supplements, and herbs, including large doses of caffeine
 - liver and cardiovascular problems
 - other serious medical conditions, especially ones that are neither well managed nor mild, as assessed by a doctor (Mitchell et al., 2023)
 - doing MDMA therapy while living with your abuser. They may react poorly to anger toward them that therapy unearths.
@@ -102,17 +102,10 @@ A limited course of MDMA therapy is generally well tolerated, but there are dang
 **Take precautions:**
 
 - Don’t drink more than 0.5 L of water during the first six hours of a single-dose session unless you need to replace large amounts of sweat(Groeneveld, 2026). Booster doses probably extend this period.
-
 - Ideally, avoid SSRIs and SNRIs for 2 months prior to the session.
-
 - Test your MDMA. The presence of some common adulterants can be checked with reagent test kits; [reddit.com/r/ReagentTesting/wiki/test_kit_suppliers](https://www.reddit.com/r/ReagentTesting/wiki/test_kit_suppliers) maintains a list of suppliers. Laboratory testing is much better; [reddit.com/r/ReagentTesting/wiki/labs](https://www.reddit.com/r/ReagentTesting/wiki/labs) maintains a list of labs. Labs can measure the amount of MDMA and other ingredients.
-
 - People with a personal history of mania should take care to sleep well before and after the session; sleep aids can help with this. They should also skip booster doses at first, then gradually increase the total dose on subsequent sessions if needed.
-
-- Only start MDMA therapy if you have slack in your life and can do a lot more therapy, MDMA-facilitated or otherwise, in the near future. On rare occasions, post-session symptom exacerbation can be severe. While it can be a part of the healing process when managed well, exacerbation can require a lot of therapy to resolve, and it may not resolve as quickly as you want.
-
-  An exception may be people with secure attachment and no mental illness, who I think have very little chance of severe exacerbation.
-
+- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, taking a week off work is needed. On rare occasions, for people with intense complex trauma, post-session symptom exacerbation is severe and persists until you work through it with more therapy (MDMA-assisted or not) or other practices.
 - Avoid driving and other risky activities on the same day as the session.
 
 Written by Mark Groeneveld (u/night81) based on a draft of their book [*Open MDMA: An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade*](https://www.doi.org/10.31234/osf.io/aps5g) and feedback from /r/mdmatherapy.
@@ -123,6 +116,8 @@ Please comment or DM if you spot any errors or have any suggestions!
 
 - Baggott, M. (2015). *Thoughts on Taking Supplements with MDMA*. [reddit.com/r/MDMA/comments/3r09sg/thoughts_on_taking_supplements_with_mdma/](https://www.reddit.com/r/MDMA/comments/3r09sg/thoughts_on_taking_supplements_with_mdma/)
 - Bergh, O. Van den, Brosschot, J., Critchley, H., Thayer, J. F., & Ottaviani, C. (2021). Better Safe than Sorry: A Common Signature of General Vulnerability for Psychopathology. *Perspectives on Psychological Science*, *16*(2), 225–246. [doi.org/10.1177/1745691620950690](https://doi.org/10.1177/1745691620950690)
+- Bonomo, Y., Norman, A., Biondo, S., Bruno, R., Daglish, M., Dawe, S., Egerton-Warburton, D., Karro, J., Kim, C., Lenton, S., Lubman, D. I., Pastor, A., Rundle, J., Ryan, J., Gordon, P., Sharry, P., Nutt, D., & Castle, D. (2019). The Australian Drug Harms Ranking Study. *Journal of Psychopharmacology*, *33*(7), 759–768. [doi.org/10.1177/0269881119841569](https://doi.org/10.1177/0269881119841569)
+- Crossin, R., Cleland, L., Wilkins, C., Rychert, M., Adamson, S., Potiki, T., Pomerleau, A. C., MacDonald, B., Faletanoai, D., Hutton, F., Noller, G., Lambie, I., Sheridan, J. L., George, J., Mercier, K., Maynard, K., Leonard, L., Walsh, P., Ponton, R., … Boden, J. (2023). The New Zealand Drug Harms Ranking Study: A Multi-Criteria Decision Analysis. *Journal of Psychopharmacology*, *37*(9), 891–903. [doi.org/10.1177/02698811231182012](https://doi.org/10.1177/02698811231182012)
 - Ecker, B., Ticic, R., & Hulley, L. (2024). *Unlocking the Emotional Brain: Memory Reconsolidation and the Psychotherapy of Transformational Change*. Taylor & Francis. [doi.org/10.4324/9781003231431](https://doi.org/10.4324/9781003231431)
 - Godes, M., Lucas, J., & Vermetten, E. (2023). Perceived Key Change Phenomena of MDMA-Assisted Psychotherapy for the Treatment of Severe PTSD: An Interpretative Phenomenological Analysis of Clinical Integration Sessions. *Frontiers in Psychiatry*, *14*. [doi.org/10.3389/fpsyt.2023.957824](https://doi.org/10.3389/fpsyt.2023.957824)
 - Groeneveld, M. (2026). *Open MDMA: An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade*. [doi.org/10.31234/osf.io/aps5g](https://doi.org/10.31234/osf.io/aps5g)
@@ -130,6 +125,7 @@ Please comment or DM if you spot any errors or have any suggestions!
 - Liechti, M., & Schmid, Y. (2026). *Interactions with Psychedelics and MDMA*. [saept.ch/wp-content/uploads/2026/03/interactions-with-Psychedelics-and-MDMA-V8-23.03.2026.pdf](https://saept.ch/wp-content/uploads/2026/03/interactions-with-Psychedelics-and-MDMA-V8-23.03.2026.pdf)
 - Mickelson, K. D., Kessler, R. C., & Shaver, P. R. (1997). Adult Attachment in a Nationally Representative Sample. *Journal of Personality and Social Psychology*, *73*(5), 1092. [doi.org/10.1037/0022-3514.73.5.1092](https://doi.org/10.1037/0022-3514.73.5.1092)
 - Mitchell, J. M., Ot'alora G., M., Kolk, B. van der, Shannon, S., Bogenschutz, M., Gelfand, Y., Paleos, C., Nicholas, C. R., Quevedo, S., Balliett, B., Hamilton, S., Mithoefer, M., Kleiman, S., Parker-Guilbert, K., Tzarfaty, K., Harrison, C., Boer, A. de, Doblin, R., Yazar-Klosinski, B., … Group, M. S. C. (2023). MDMA-Assisted Therapy for Moderate to Severe PTSD: A Randomized, Placebo-Controlled Phase 3 Trial. *Nature Medicine*. [doi.org/10.1038/s41591-023-02565-4](https://doi.org/10.1038/s41591-023-02565-4)
+- Nutt, D., King, L., & Phillips, L. (2010). Drug Harms in the UK: A Multi-Criterion Decision Analysis. *Lancet (London, England)*, *376*(9752), 1558–1565. [doi.org/10.1016/S0140-6736(10)61462-6](https://doi.org/10.1016/S0140-6736(10)61462-6)
 - Psychedelic Alpha. (2025). Unpacking FDA's MDMA Rejection Letter and the Road Ahead for Lykos. *Psychedelic Alpha*. [psychedelicalpha.com/news/unpacking-fdas-mdma-rejection-letter-and-the-road-ahead-for-lykos](https://psychedelicalpha.com/news/unpacking-fdas-mdma-rejection-letter-and-the-road-ahead-for-lykos)
 - Razvi, S., & Elfrink, S. (2020). The PSIP Model. An Introduction to a Novel Method of Therapy: Psychedelic Somatic Interactional Psychotherapy. *Journal of Psychedelic Psychiatry*, *2*(3), 1–24. [journalofpsychedelicpsychiatry.org/\_files/ugd/e07c59_d4d1db6fc0174f27bef58a6124aba50e.pdf](https://www.journalofpsychedelicpsychiatry.org/_files/ugd/e07c59_d4d1db6fc0174f27bef58a6124aba50e.pdf)
 - Robinson, O. C., Evans, J., Luke, D., McAlpine, R., Sahely, A., Fisher, A., Sundeman, S., Ketzitzidou Argyri, E., Murphy-Beiner, A., Michelle, K., & Prideaux, E. (2024). Coming Back Together: A Qualitative Survey Study of Coping and Support Strategies Used by People to Cope with Extended Difficulties after the Use of Psychedelic Drugs. *Frontiers in Psychology*, *15*. [doi.org/10.3389/fpsyg.2024.1369715](https://doi.org/10.3389/fpsyg.2024.1369715)
