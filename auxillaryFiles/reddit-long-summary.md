@@ -8,7 +8,7 @@ More broadly, MDMA therapy is a powerful tool for
 - connecting with yourself, those you love, and the world
 - resolving conflict
 - developing equanimity, patience, compassion, introspection, resilience, alignment of behavior with goals, and cognitive and emotional flexibility
-- unburdening from hypervigilance, fear, chronic stress, loneliness, shame, guilt, etc.
+- unburdening yourself from hypervigilance, fear, chronic stress, loneliness, shame, guilt, etc.
 - focusing on what you can change and letting go of the things you can’t
 
 Many self-reports of successful MDMA therapy can be found at [reddit.com/r/mdmatherapy/top/?sort=top&t=all](https://reddit.com/r/mdmatherapy/top/?sort=top&t=all). The top posts mostly describe productive sessions that don’t contain intense dissociation, avoidance, resistance, or symptom worsening. You can see occasional descriptions of less productive or more disruptive sessions by sorting by *new.* In Godes et al. (2023), therapy clients described how they felt MDMA therapy worked during their sessions: staying with what “is”; decreased reactivity; insight, reflection, linking; mental clarity; recovery of traumatic \[episodic\] memories; disentangling trauma from self; reuniting lost affects and parts; self-acceptance; joy, happiness, gratitude; hope and empowerment; relaxation, calmness, peace; comfort; gratitude, compassion, empathy; union, wider perspective; inner healing intelligence \[the therapeutic framework used in this study\]; accessibility to emotions; and mind-body connection.
@@ -17,29 +17,29 @@ As of 2026, MDMA has not been approved by most medical regulators. There is disa
 
 ## How Trauma and Insecurity Affect Us
 
-Our brains continually create internal models to move through the world and thrive(Ecker et al., 2024). These models create our thoughts and beliefs (e.g., “I can’t do anything right,” “I am bad”), emotional reactions, and behavioral patterns. Different therapeutic frameworks call these models schemas, parts, priors, and so on. Sometimes, the schemas we learn early in life are not very accurate, especially outside the schema’s original context. This often starts in situations of emotional or physical insecurity or trauma, where we learn particularly deep, pervasive, negative, and durable schemas about ourselves, other people, and relationships. For instance, we might learn “I will die if I express vulnerability” in childhood. That might have been accurate in that context, but as an adult it causes problems because the brain learned an over-generalized principle rather than a more nuanced schema such as “I will die if I express vulnerability to my parents while I am young.”
+Our brains continually create internal models to move through the world and thrive(Ecker et al., 2024). These models generate our thoughts and beliefs (e.g., “I can’t do anything right,” “I am bad”), emotional reactions, and behavioral patterns. Different therapeutic frameworks call these models schemas, parts, priors, and so on. Sometimes, the schemas we learn early in life are not very accurate, especially outside their original context. This often starts in situations of emotional or physical insecurity or trauma, where we learn particularly deep, pervasive, negative, and durable schemas about ourselves, other people, and relationships. For instance, we might learn “I will die if I express vulnerability” in childhood. That might have been accurate in that limited context, but in adulthood it causes problems because the brain learned an over-generalized principle rather than a more nuanced schema such as “I will die if I express vulnerability to my parents while I am young.”
 
 Schemas of imminent threat and powerlessness also cause our nervous systems to activate the defensive states of arousal, flight-or-fight, freeze, and tonic/collapsed immobility(Kozlowska et al., 2015). The last of these is one type of dissociation.
 
-Our brains have an updating process called memory^(1) reconsolidation that in normal circumstances modifies schemas to accurately represent different situations(Ecker et al., 2024). Unfortunately, avoidance (often unnoticed or unconscious) and possibly other processes can inhibit updating(Bergh et al., 2021).
+Our brains have an updating process called memory reconsolidation,^(1) which, in normal circumstances, modifies schemas to accurately represent different situations(Ecker et al., 2024). Unfortunately, avoidance (often unnoticed or unconscious) and possibly other processes can inhibit updating(Bergh et al., 2021).
 
 ## How MDMA Therapy Works
 
-MDMA starts the blocked update process for any stuck schema you activate or trigger during the session and then stay present with. Staying present means focusing on it and allowing it to be felt in the body and mind without acting to end, alter, escape, or explain it away. It can also include *investigative feeling,* feeling how the experience changes as you move, as your thoughts and triggers change, or as the schema reconsolidates. Thinking, writing, or talking about your issue is often sufficient to activate updating during a session. After the schema updates, it will not reactivate after the session is over, though complex schemas have numerous parts that you must update individually. Dissociation and flight-or-fight also resolve once you update the underlying schemas.
+MDMA starts the blocked update process for any stuck schema you activate or trigger during the session and then stay present with. Staying present means focusing on it and allowing it to be felt in the body and mind without acting to end, alter, or escape it, or to explain it away. It can also include *investigative feeling,* feeling how the experience changes as you move, as your thoughts and triggers change, or as the schema reconsolidates. Thinking, writing, or talking about your issue is often sufficient to activate updating during a session. After the schema updates, it will never reactivate, though complex schemas have numerous parts that you must update individually. Dissociation and flight-or-fight also resolve once you update the underlying schemas.
 
 This is a powerful process but is not a quick fix unless your issues are simple. People typically need to do a lot of between-session therapy and multiple MDMA sessions. Resolving the most severe issues will take years of hard work.
 
-Temporary symptom worsening is likely the most significant downside. It is a common and probably often unavoidable phase of therapy for those with severe trauma. Unfortunately, people are sometimes not explicitly aware they have gone through severe trauma. This may happen if the abuse didn’t involve any dramatic events, it was explained away as cultural tradition, it happened during the period of childhood amnesia, or it’s not remembered for another reason. A diagnosis of mental illness indicates higher risk as well.
+Temporary symptom worsening is likely the most significant downside. It is a common and probably often unavoidable phase of therapy for those with severe trauma. Unfortunately, people are sometimes not explicitly aware they have gone through severe trauma. This may happen if the trauma didn’t involve any dramatic events, it was explained away as cultural tradition, it happened during the period of childhood amnesia, or it’s not remembered for another reason. A diagnosis of mental illness indicates higher risk as well.
 
-*Symptom worsening is occasionally prolonged and overwhelming, especially when poorly managed.* It may also, on rare occasions, exacerbate or activate dangerous symptoms like psychosis or suicidality. In Robinson et al. (2024), people with prolonged post-psychedelic symptoms reported the following activities as helpful, in order of most to least commonly reported: peers and community support; professional therapeutic or coaching assistance; meditation and prayer; reading for self-education; physical exercise; journaling; breathing strategies; embodied contemplative practices; time in nature; and acceptance and surrender^(2).
+*Symptom worsening is occasionally prolonged and overwhelming, especially when poorly managed.* It may also, on rare occasions, exacerbate or activate dangerous symptoms like psychosis or suicidality. In Robinson et al. (2024), people with prolonged post-psychedelic symptoms reported the following activities as helpful, in order from most to least commonly reported: peer and community support; professional therapeutic or coaching assistance; meditation and prayer; reading for self-education; physical exercise; journaling; breathing strategies; embodied contemplative practices; time in nature; and acceptance and surrender.^(2)
 
 MDMA therapy tends to speed up both healing and symptom worsening. Additional MDMA sessions and regular therapy often help work through symptom worsening.
 
-Symptom worsening is sometimes caused by experiences that feel like remembering forgotten events. There is no way to determine how accurate these memories are other than independent corroboration. See [psychedelicsandrecoveredmemories.com](https://psychedelicsandrecoveredmemories.com) for more information.
+Symptom worsening is sometimes caused by experiences that feel like remembering forgotten events. There is no way other than independent corroboration to determine how accurate these memories are. See [psychedelicsandrecoveredmemories.com](https://psychedelicsandrecoveredmemories.com) for more information.
 
 ## The MDMA Therapy Session
 
-A standard, safe dose is 100 mg for body masses less than 60 kg (132 lb) and 125 mg for those heavier(Baggott, 2015; Liechti & Schmid, 2026). People over 75 years old also start with 100 mg. These doses can be adjusted if the standard dose doesn’t work for you. Low doses generally don’t work, and too high a dose might be so blissful that you can’t engage with your stuck schemas.
+A standard, safe dose is 100 mg for bodies lighter than 60 kg (132 lb) and 125 mg for those heavier(Baggott, 2015; Liechti & Schmid, 2026). People over 75 years old also start with 100 mg. These doses can be adjusted if the standard dose doesn’t work for you. Low doses generally don’t work, and too high a dose might be so blissful that you can’t engage with your stuck schemas.
 
 Booster doses at half the strength of the initial dose are sometimes taken 1.5–2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions(Baggott, 2015). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, **gradually reduce the amount of MDMA you take to find your minimum dose that is still strongly effective.**
 
@@ -51,7 +51,7 @@ Post-session journaling, therapy, nature walks, and other introspective activiti
 
 It’s common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It’s often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself can also last a few days.
 
-The Fireside Project offers a hotline to help people through challenging psychedelic experiences at [+1 (623) 473-7433](tel:+1%20(623)%20473-7433) in the USA. [tripsit.me/webchat](https://tripsit.me/webchat) is a chatroom available anywhere.
+The Fireside Project offers a hotline ([+1 (623) 473-7433](tel:+1%20(623)%20473-7433)) in the USA to help people through challenging psychedelic experiences. [tripsit.me/webchat](https://tripsit.me/webchat) is a chatroom available anywhere.
 
 There is almost no data on how frequently sessions can safely be done, though there are many strong opinions on the subject. The 4-week spacing used in the clinical trials might be a reasonable minimum in the absence of better data.
 
@@ -67,7 +67,7 @@ There are a few important factors when working with a guide, therapist, or other
 
 ## Medical, Psychological, and Drug Interaction Risks
 
-Drug-misuse experts consistently rank MDMA as significantly less harmful than marijuana and far less harmful than alcohol (Bonomo et al., 2019; Crossin et al., 2023; Nutt et al., 2010). However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence.
+Drug-misuse experts consistently rank MDMA as less harmful than marijuana and far less harmful than alcohol (Bonomo et al., 2019; Crossin et al., 2023; Nutt et al., 2010). However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence.
 
 **Always avoid (significant risk of death or irreversible damage):**
 
@@ -81,8 +81,8 @@ Drug-misuse experts consistently rank MDMA as significantly less harmful than ma
 - a family or personal history of psychosis
 - a personal history of addiction to stimulants
 - a total dose over 2 mg/kg per session, especially across more than a handful of sessions
-- session spacing of less than 4 weeks at 1.5 mg/kg per session. Higher doses likely increase safe spacing.
-- drugs, medications, supplements, and herbs, including large doses of caffeine
+- session spacing of less than 4 weeks at doses of 1.5 mg/kg per session. Higher doses likely require longer spacing.
+- medications, supplements, and herbs, including large doses of caffeine
 - liver and cardiovascular problems
 - other serious medical conditions, especially ones that are neither well managed nor mild, as assessed by a doctor (Mitchell et al., 2023)
 - doing MDMA therapy while living with your abuser. They may react poorly to anger toward them that therapy unearths.
@@ -93,7 +93,7 @@ Drug-misuse experts consistently rank MDMA as significantly less harmful than ma
 - Ideally, avoid SSRIs and SNRIs for 2 months prior to the session.
 - Test your MDMA. The presence of some common adulterants can be checked with reagent test kits; [reddit.com/r/ReagentTesting/wiki/test_kit_suppliers](https://www.reddit.com/r/ReagentTesting/wiki/test_kit_suppliers) maintains a list of suppliers. Laboratory testing is much better; [reddit.com/r/ReagentTesting/wiki/labs](https://www.reddit.com/r/ReagentTesting/wiki/labs) maintains a list of labs. Labs can measure the amount of MDMA and other ingredients.
 - People with a personal history of mania should take care to sleep well before and after the session; sleep aids can help with this. They should also skip booster doses at first, then gradually increase the total dose on subsequent sessions if needed.
-- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, taking a week off work is needed. On rare occasions, for people with intense complex trauma, post-session symptom exacerbation is severe and persists until you work through it with more therapy (MDMA-assisted or not) or other practices.
+- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, you may need a week off work. On rare occasions, if you have severe complex trauma, post-session symptom exacerbation can be intense and persist until you work through it with more therapy (MDMA-assisted or not) or certain other practices.
 - Avoid driving and other risky activities on the same day as the session.
 
 Written by Mark Groeneveld (u/night81) based on a draft of their book [*Open MDMA: An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade*](https://www.doi.org/10.31234/osf.io/aps5g) and feedback from /r/mdmatherapy.
@@ -122,7 +122,7 @@ Please comment or DM if you spot any errors or have any suggestions!
 
 # Notes
 
-1. In this case, memory refers to implicit memory, not explicit memory of events and facts (Ecker et al., 2024). Implicit memory is our often unconscious model of the world and self.
+1. In this case, *memory* refers to implicit memory, not explicit memory of events and facts (Ecker et al., 2024). Implicit memory is our often unconscious model of the world and self.
 2. I excluded those reported by fewer than 10% of participants so that the items would represent something of a consensus.
 
-Updated November 30, 2026
+Updated December 1, 2026

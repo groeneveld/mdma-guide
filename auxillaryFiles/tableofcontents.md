@@ -64,7 +64,7 @@
     - Mindset
     - Setting
     - Tools
-    - Preparation for the Post-Session
+    - Preparation for the Post-Session Period
   - Reconsolidation Barriers: Avoidance, Muting, and Opioid Dampening
     - Increasing Safety
     - Paying Attention
