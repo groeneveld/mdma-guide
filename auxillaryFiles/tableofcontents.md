@@ -1,7 +1,7 @@
 # Table of Contents
 
 - Abstract
-- Disclaimer
+- Disclaimer (Please Read)
 - Contents
 - Preface
 - Summary
@@ -88,7 +88,6 @@
     - Not Getting to the Issue, Schema, or Memory You Want to Address
     - Symptoms Come Back After a Few Weeks
     - Still High More than 24 hours Later
-    - Feeling Like You Are Going Crazy
     - Sessions Feel Like They're Becoming Less Effective Over Time
     - Remembering Previously Forgotten Events
     - Session Included Unusual Elements Not Mentioned Here

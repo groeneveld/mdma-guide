@@ -25,7 +25,7 @@ Our brains have an updating process called memory reconsolidation,^(1) which, in
 
 ## How MDMA Therapy Works
 
-MDMA starts the blocked update process for any stuck schema you activate or trigger during the session and then stay present with. Staying present means focusing on it and allowing it to be felt in the body and mind without acting to end, alter, or escape it, or to explain it away. It can also include *investigative feeling,* feeling how the experience changes as you move, as your thoughts and triggers change, or as the schema reconsolidates. Thinking, writing, or talking about your issue is often sufficient to activate updating during a session. After the schema updates, it will never reactivate, though complex schemas have numerous parts that you must update individually. Dissociation and flight-or-fight also resolve once you update the underlying schemas.
+MDMA starts the blocked update process for any stuck schema you activate or trigger during the session and then stay present with. Staying present means focusing on it and allowing it to be felt in the body and mind without acting to end, alter, or escape it, or to explain it away. It can also include *investigative feeling,* feeling how the experience changes as you move, as your thoughts and triggers change, or as the schema reconsolidates. Thinking, writing, or talking about your issue is often sufficient to activate updating during a session. After the schema updates, that particular piece of it will never reactivate, though complex schemas have numerous parts that you must update individually. Dissociation and flight-or-fight also resolve once you update the underlying schemas.
 
 This is a powerful process but is not a quick fix unless your issues are simple. People typically need to do a lot of between-session therapy and multiple MDMA sessions. Resolving the most severe issues will take years of hard work.
 
@@ -39,11 +39,11 @@ Symptom worsening is sometimes caused by experiences that feel like remembering 
 
 ## The MDMA Therapy Session
 
-A standard, safe dose is 100 mg for bodies lighter than 60 kg (132 lb) and 125 mg for those heavier(Baggott, 2015; Liechti & Schmid, 2026). People over 75 years old also start with 100 mg. These doses can be adjusted if the standard dose doesn’t work for you. Low doses generally don’t work, and too high a dose might be so blissful that you can’t engage with your stuck schemas.
+A standard, safe dose is 100 mg for bodies lighter than 60 kg (132 lb) and 125 mg for those heavier(Baggott, 2015; Liechti & Schmid, 2026). People over 75 years old also start with 100 mg. These doses can be adjusted if the standard dose doesn’t work for you. Low doses generally don’t work, and too high a dose is occationally so blissful that you can’t engage with your stuck schemas.
 
 Booster doses at half the strength of the initial dose are sometimes taken 1.5–2.5 hours later to lengthen the session. Boosters worked well in large clinical trials with no obvious or reported adverse effects. However, there is less certainty that these higher total doses are safe for more than a handful of sessions(Baggott, 2015). Booster doses might be fine at first, but once you have established a reliably therapeutic routine, **gradually reduce the amount of MDMA you take to find your minimum dose that is still strongly effective.**
 
-The main activity is emotionally engaging with your issues. This often happens naturally when you just take MDMA and let yourself feel whatever comes up without trying to control the experience. If not much is happening or you’re spending your time thinking, try deliberately activating (triggering) your anxieties, depression, panic, etc., then staying with that feeling, whatever it is. If you have the right dose of MDMA and aren’t dissociating, those feelings should gradually dissipate as the schemas that create them update. If you don’t have a clear idea of your issues, pre-session journaling or therapy might help.
+The main activity is engaging emotionally with your issues. This often happens naturally when you just take MDMA, intend to address your issues, and let yourself feel whatever comes up without trying to control the experience. If not much is happening or you’re spending your time thinking, try deliberately activating (triggering) your anxieties, depression, panic, etc., then staying with that feeling, whatever it is. Those feelings should gradually dissipate as the schemas that create them update, though a few things can block the process. People commonly transition through a series of feelings as each one dissipates.
 
 If you’re dissociating, Razvi & Elfrink (2020, p. 14) recommends “bringing blankness, flat affect, nothingness, boredom, sleepiness, or sobriety \[the subjective feelings of dissociation\] into focus.” Then, “it might take staying with it from minutes to a full day-long session, but it will crack.” A skilled practitioner may be especially helpful here.
 
@@ -51,9 +51,9 @@ Post-session journaling, therapy, nature walks, and other introspective activiti
 
 It’s common to experience moderately increased psychological turmoil for days to weeks after a session. MDMA helps us confront distressing feelings that we have been avoiding, and our minds can feel anxiety about that until we process those feelings and reactions. It’s often worth developing a set of healthy coping practices to help you through this period. Lingering effects of the MDMA itself can also last a few days.
 
-The Fireside Project offers a hotline ([+1 (623) 473-7433](tel:+1%20(623)%20473-7433)) in the USA to help people through challenging psychedelic experiences. [tripsit.me/webchat](https://tripsit.me/webchat) is a chatroom available anywhere.
+The Fireside Project offers a hotline ([+1 (623) 473-7433](tel:+1%20(623)%20473-7433)) in the USA and Canada to help people through challenging psychedelic experiences.
 
-There is almost no data on how frequently sessions can safely be done, though there are many strong opinions on the subject. The 4-week spacing used in the clinical trials might be a reasonable minimum in the absence of better data.
+There is almost no data on how frequently sessions can safely be done, though there are many strong opinions on the subject. The 4-week spacing used in the clinical trials might be a reasonable minimum in the absence of better data, though I suggest sticking to 1.5 mg/kg at that frequency.
 
 ## Working with a Mental Health Practitioner
 
@@ -67,16 +67,16 @@ There are a few important factors when working with a guide, therapist, or other
 
 ## Medical, Psychological, and Drug Interaction Risks
 
-Drug-misuse experts consistently rank MDMA as less harmful than marijuana and far less harmful than alcohol (Bonomo et al., 2019; Crossin et al., 2023; Nutt et al., 2010). However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence.
+Drug-misuse experts consistently rank MDMA as less harmful than marijuana and far less harmful than alcohol (Bonomo et al., 2019; Crossin et al., 2023; Nutt et al., 2010). However, there are dangerous drug/supplement/herb interactions, medical contraindications, side effects, and psychological risks. Some of the following recommendations are best guesses based on sparse evidence. Consider asking your trusted doctor, pharmacist, or therapist for help assessing or managing any of these items that apply to your situation.
 
-**Always avoid (significant risk of death or irreversible damage):**
+*Always avoid (significant risk of death or irreversible damage):*
 
 - MAOIs and ayahuasca
 - ritonavir, cobicistat, or HIV drugs that contain them
 - over 200 lifetime doses (boosters count as partial extra doses)
 - hyperthyroidism that is neither well managed nor mild, as assessed by a doctor (Mitchell et al., 2023)
 
-**Use caution with:**
+*Use caution with:*
 
 - a family or personal history of psychosis
 - a personal history of addiction to stimulants
@@ -85,20 +85,20 @@ Drug-misuse experts consistently rank MDMA as less harmful than marijuana and fa
 - medications, supplements, and herbs, including large doses of caffeine
 - liver and cardiovascular problems
 - other serious medical conditions, especially ones that are neither well managed nor mild, as assessed by a doctor (Mitchell et al., 2023)
-- doing MDMA therapy while living with your abuser. They may react poorly to anger toward them that therapy unearths.
+- doing MDMA therapy while living with, or dependent on, your abuser. They may react poorly to certain emotions that therapy lets you start feeling, like anger directed at them. Consider establishing some independence from them first. At least arrange a safe place to stay where you can express your unsettled emotions for a few days or a week after a session.
 
-**Take precautions:**
+*Take precautions:*
 
 - Don’t drink more than 0.5 L of water during the first six hours of a single-dose session unless you need to replace large amounts of sweat(Groeneveld, 2026). Booster doses probably extend this period.
 - Ideally, avoid SSRIs and SNRIs for 2 months prior to the session.
 - Test your MDMA. The presence of some common adulterants can be checked with reagent test kits; [reddit.com/r/ReagentTesting/wiki/test_kit_suppliers](https://www.reddit.com/r/ReagentTesting/wiki/test_kit_suppliers) maintains a list of suppliers. Laboratory testing is much better; [reddit.com/r/ReagentTesting/wiki/labs](https://www.reddit.com/r/ReagentTesting/wiki/labs) maintains a list of labs. Labs can measure the amount of MDMA and other ingredients.
 - People with a personal history of mania should take care to sleep well before and after the session; sleep aids can help with this. They should also skip booster doses at first, then gradually increase the total dose on subsequent sessions if needed.
-- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, you may need a week off work. On rare occasions, if you have severe complex trauma, post-session symptom exacerbation can be intense and persist until you work through it with more therapy (MDMA-assisted or not) or certain other practices.
+- MDMA therapy is easier if you have slack in your life. People often need a day or two to recover. Once in a while, you may need a week off work. On rare occasions, if you have severe complex trauma, intense post-session symptom exacerbation can persist until you work through it with more therapy (MDMA-assisted or not) or certain other practices.
 - Avoid driving and other risky activities on the same day as the session.
 
-Written by Mark Groeneveld (u/night81) based on a draft of their book [*Open MDMA: An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade*](https://www.doi.org/10.31234/osf.io/aps5g) and feedback from /r/mdmatherapy.
+Written by Mark Groeneveld (u/night81) based on their work-in-progress book [*Open MDMA: An Evidence-Based Synthesis, Theory, and Manual for MDMA Therapy Based on Memory Reconsolidation, Complex Systems, and the Defense Cascade*](https://www.doi.org/10.31234/osf.io/aps5g) and feedback from /r/mdmatherapy.
 
-Please comment or DM if you spot any errors or have any suggestions!
+Please comment or DM if you spot any errors or have any suggestions! You can also submit anonymous feedback [here](https://docs.google.com/forms/d/e/1FAIpQLScZe2h4L9PcLQGGpuerk44FXiWThRC2w6YNwSm67OXIJun-rA/viewform?usp=dialog). The more specific the feedback, the more helpful it is to me.
 
 # References
 
@@ -125,4 +125,4 @@ Please comment or DM if you spot any errors or have any suggestions!
 1. In this case, *memory* refers to implicit memory, not explicit memory of events and facts (Ecker et al., 2024). Implicit memory is our often unconscious model of the world and self.
 2. I excluded those reported by fewer than 10% of participants so that the items would represent something of a consensus.
 
-Updated December 1, 2026
+Updated December 9, 2026

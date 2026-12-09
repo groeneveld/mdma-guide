@@ -78,7 +78,9 @@
 // The first mention of each term in every chapter/section is linked to its
 // glossary entry, matched by the term's stems (case-insensitive, expanded to
 // the whole word). Skipped: headings, citations, the term's own defining
-// section, the contents, the bibliography and the glossary itself.
+// section, the contents and the bibliography. In the glossary, each entry
+// counts as its own section (a `<gls-scope>` marker opens it), so entries link
+// to each other but never to themselves.
 //
 // Places that must not get links (headings, citations) set `hyphenate: false`
 // on their text; the link rule checks for that flag.
@@ -89,10 +91,15 @@
 #let gls-hit(id, term, it) = context {
   if text.hyphenate == false { return it }
   let sections = query(
-    heading.where(level: 1).or(heading.where(level: 2)).before(here()),
+    heading.where(level: 1)
+      .or(heading.where(level: 2))
+      .or(selector(<gls-scope>))
+      .before(here()),
   )
   if sections.len() == 0 { return it }
   let section = sections.last()
+  // Inside a glossary entry: never link the entry's own term.
+  if section.func() == metadata and section.value == id { return it }
   // Front matter (Abstract, Disclaimer, changelog) stays unlinked.
   if not query(heading.where(level: 1).before(here())).last().outlined { return it }
   if term.defined-in != none and section.at("label", default: none) == term.defined-in {
@@ -127,10 +134,11 @@
 #let print-glossary(terms) = {
   [#heading(level: 1, numbering: none)[Glossary] <sec:glossary>]
   for (id, term) in terms.pairs().sorted(key: ((_, t)) => lower(t.name)) {
-    let entry = [#block(below: 1.2em)[
+    let entry = [#metadata(id)<gls-scope>#block(below: 1.2em)[
       #set par(first-line-indent: 0pt)
-      #set text(hyphenate: false)
-      #strong(term.name) #sym.space.quad #term.description
+      // Hand-written links in a description are kept as they are.
+      #show link: set text(hyphenate: false)
+      #text(hyphenate: false, strong(term.name)) #sym.space.quad #term.description
     ]#gls-entry-label(id)]
     // In HTML the entries are bare divs; the class lets html.css rule them apart.
     context if is-html() { html.elem("div", attrs: (class: "glossary-entry"), entry) } else { entry }
@@ -160,9 +168,9 @@
   context if is-html() { html.elem("div", attrs: (class: "local-toc"), body) } else { body }
 }
 
-// Bold label introducing a list or short passage; not a heading. As a block it
+// Italic label introducing a list or short passage; not a heading. As a block it
 // gets no first-line indent, and sticky keeps it on the page with what follows.
-#let lead(body) = block(above: 1.2em, below: 0.65em, sticky: true, strong(body))
+#let lead(body) = block(above: 1.2em, below: 0.65em, sticky: true, emph(body))
 
 // A page break in the PDF; nothing in HTML.
 #let page-break() = context if not is-html() { pagebreak(weak: true) }
